@@ -23,7 +23,7 @@ html = html.replace(
   `<!-- TAILWIND:STYLE --><style>${css}</style><!-- /TAILWIND:STYLE -->`
 );
 
-fs.writeFileSync(path.join(DIST_DIR, 'index.html'), html);
+fs.writeFileSync(path.join(DIST_DIR, 'sitio.html'), html);
 
 const ASSETS_SRC = path.join(ROOT, 'src', 'assets');
 const ASSETS_DST = path.join(DIST_DIR, 'assets');
@@ -37,8 +37,11 @@ if (fs.existsSync(ASSETS_SRC)) {
 
 const LANDING_SRC = path.join(ROOT, 'src', 'luna-de-miel.html');
 if (fs.existsSync(LANDING_SRC)) {
+  fs.copyFileSync(LANDING_SRC, path.join(DIST_DIR, 'index.html'));
   fs.copyFileSync(LANDING_SRC, path.join(DIST_DIR, 'luna-de-miel.html'));
-  console.log('✓ Landing luna de miel → dist/luna-de-miel.html');
+  console.log('✓ Landing luna de miel → dist/index.html (home) + dist/luna-de-miel.html');
+} else {
+  fs.copyFileSync(path.join(DIST_DIR, 'sitio.html'), path.join(DIST_DIR, 'index.html'));
 }
 
 fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), [
@@ -150,4 +153,4 @@ fs.writeFileSync(path.join(DIST_DIR, 'terminos.html'), legalPage(
 
 fs.rmSync(TMP_DIR, { recursive: true, force: true });
 
-console.log(`✓ Build listo → dist/index.html (${(Buffer.byteLength(html) / 1024).toFixed(1)} KB)`);
+console.log(`✓ Sitio anterior → dist/sitio.html (${(Buffer.byteLength(html) / 1024).toFixed(1)} KB)`);
