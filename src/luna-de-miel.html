@@ -92,6 +92,15 @@
   .btn-block{width:100%}
   .header-cta{padding:.7rem 1.25rem;font-size:.9rem}
 
+  .topbar{background:var(--navy);color:#fff;font-size:.8rem}
+  .topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;height:36px}
+  .topbar a{color:#fff;font-weight:500}
+  .topbar .tb-right{display:flex;align-items:center;gap:18px}
+  .topbar .tb-right a:hover{color:var(--yellow)}
+  .main-nav{display:flex;align-items:center;gap:28px}
+  .main-nav a{font-family:var(--serif);font-weight:500;font-size:.92rem;color:var(--navy);transition:color .2s ease}
+  .main-nav a:hover{color:var(--orange)}
+
   :focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
 
   .hero{
@@ -110,9 +119,13 @@
   .search-card{
     background:var(--white);border-radius:16px;
     box-shadow:0 26px 60px -24px rgba(0,43,92,.45);
-    padding:22px;display:grid;
-    grid-template-columns:1.5fr 1fr .85fr auto;gap:16px;align-items:end;
+    padding:20px;
   }
+  .search-tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:16px;overflow-x:auto}
+  .search-tabs .tab{background:none;border:0;cursor:pointer;padding:10px 16px;font-family:var(--serif);font-weight:600;font-size:.9rem;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap;transition:color .2s ease}
+  .search-tabs .tab:hover{color:var(--navy)}
+  .search-tabs .tab.active{color:var(--navy);border-bottom-color:var(--orange)}
+  .search-grid{display:grid;grid-template-columns:1.5fr 1fr .85fr auto;gap:16px;align-items:end}
   .field{display:flex;flex-direction:column;gap:6px;min-width:0}
   .field label{font-family:var(--serif);font-size:.72rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
   .field input,.field select{
@@ -166,8 +179,22 @@
   .step h3{color:var(--navy);margin-bottom:2px}
   .step p{color:var(--muted);font-size:.95rem;font-weight:300}
 
+  .destinos{background:var(--white);padding:clamp(56px,7vw,88px) 0;border-top:1px solid var(--line)}
+  .deal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:34px}
+  .deal{background:var(--white);border-radius:16px;overflow:hidden;border:1px solid rgba(0,43,92,.07);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+  .deal:hover{transform:translateY(-6px);box-shadow:var(--shadow-md)}
+  .deal-media{position:relative;aspect-ratio:16/11;overflow:hidden}
+  .deal-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .deal:hover .deal-media img{transform:scale(1.06)}
+  .deal-tag{position:absolute;top:12px;left:12px;background:var(--orange);color:#fff;font-family:var(--serif);font-weight:600;font-size:.7rem;letter-spacing:.05em;text-transform:uppercase;padding:.32rem .62rem;border-radius:8px}
+  .deal-body{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1}
+  .deal-body h3{color:var(--navy);font-size:1.02rem;margin-bottom:4px}
+  .deal-body p{color:var(--muted);font-size:.88rem;font-weight:300;margin-bottom:14px}
+  .deal-cta{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:#fff;font-family:var(--serif);font-weight:600;font-size:.9rem;padding:.72rem 1rem;border-radius:9px;transition:background .2s ease}
+  .deal-cta:hover{background:var(--orange-dark)}
+
   .site-footer{background:var(--navy);color:#fff;padding:52px 0 24px}
-  .footer-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:28px;align-items:flex-start}
+  .footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;align-items:start}
   .footer-logo{height:46px;width:auto;display:block}
   .footer-brand p{margin-top:12px;max-width:340px;color:rgba(255,255,255,.72);font-size:.9rem;font-weight:300}
   .footer-col h4{font-family:var(--serif);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:12px;font-weight:600}
@@ -189,22 +216,29 @@
   .wa-float svg{width:30px;height:30px;fill:currentColor}
 
   @media (max-width:900px){
-    .search-card{grid-template-columns:1fr 1fr;gap:14px}
-    .search-card .btn-orange{grid-column:1 / -1}
+    .main-nav{display:none}
+    .search-grid{grid-template-columns:1fr 1fr;gap:14px}
+    .search-grid .btn-orange{grid-column:1 / -1}
     .pillar-grid{grid-template-columns:repeat(2,1fr)}
+    .deal-grid{grid-template-columns:repeat(2,1fr)}
     .steps-grid{grid-template-columns:1fr}
     .steps-media{order:-1;max-width:560px;margin:0 auto}
+    .footer-top{grid-template-columns:1fr 1fr}
   }
   @media (max-width:600px){
+    .topbar .tb-left{display:none}
+    .topbar-inner{justify-content:center}
     .header-inner{height:64px}
     .brand img{height:38px}
     .header-cta{padding:.6rem 1rem;font-size:.82rem}
     .hero{padding:70px 0 150px;min-height:auto}
     .search-zone{margin-top:-72px}
-    .search-card{grid-template-columns:1fr;border-radius:14px;padding:16px}
-    .search-card .btn-orange{grid-column:auto}
+    .search-grid{grid-template-columns:1fr}
+    .search-grid .btn-orange{grid-column:auto}
+    .search-card{border-radius:14px;padding:16px}
     .pillar-grid{grid-template-columns:1fr}
-    .footer-top{flex-direction:column}
+    .deal-grid{grid-template-columns:1fr}
+    .footer-top{grid-template-columns:1fr}
     .footer-bottom{flex-direction:column;align-items:flex-start}
   }
   @media (prefers-reduced-motion:reduce){
@@ -215,9 +249,21 @@
 </head>
 <body>
 
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <span class="tb-left">Concierge de lunas de miel · Atención 24/7</span>
+    <div class="tb-right"><a href="tel:+523334414425">+52 33 3441 4425</a></div>
+  </div>
+</div>
+
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#top" aria-label="Sivantur, inicio"><img src="assets/logo.png" alt="Sivantur — Tu aliado experto en viajes" width="401" height="171" decoding="async"></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#destinos">Destinos</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#como-funciona">Cómo funciona</a>
+    </nav>
     <a class="btn btn-orange header-cta" href="#cotizar">Cotizar ahora</a>
   </div>
 </header>
@@ -236,31 +282,93 @@
   <section class="search-zone" id="cotizar">
     <div class="wrap">
       <div class="search-card">
-        <div class="field">
-          <label for="destino">Destino</label>
-          <input type="text" id="destino" placeholder="Ej. Cancún, Europa, Maldivas" autocomplete="off">
+        <div class="search-tabs" role="tablist">
+          <button class="tab active" type="button">Lunas de miel</button>
+          <button class="tab" type="button">Paquetes</button>
+          <button class="tab" type="button">Destinos</button>
         </div>
-        <div class="field">
-          <label for="fecha">Fecha aproximada</label>
-          <input type="text" id="fecha" placeholder="Ej. Junio 2026" autocomplete="off">
+        <div class="search-grid">
+          <div class="field">
+            <label for="destino">Destino</label>
+            <input type="text" id="destino" placeholder="Ej. Cancún, Europa, Maldivas" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="fecha">Fecha aproximada</label>
+            <input type="text" id="fecha" placeholder="Ej. Junio 2026" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="pax">Pasajeros</label>
+            <select id="pax">
+              <option value="2">2</option>
+              <option value="1">1</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5 o más">5 o más</option>
+            </select>
+          </div>
+          <a id="searchCta" class="btn btn-orange btn-block" href="https://wa.me/523334414425?text=Hola%20Sivantur%21%20Quiero%20cotizar%20mi%20luna%20de%20miel." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
         </div>
-        <div class="field">
-          <label for="pax">Pasajeros</label>
-          <select id="pax">
-            <option value="2">2</option>
-            <option value="1">1</option>
-            <option value="3">3</option>
-            <option value="4">4</option>
-            <option value="5 o más">5 o más</option>
-          </select>
-        </div>
-        <a id="searchCta" class="btn btn-orange btn-block" href="https://wa.me/523334414425?text=Hola%20Sivantur%21%20Quiero%20cotizar%20mi%20luna%20de%20miel." target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp</a>
       </div>
       <div class="trust">
         <span><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> Atención personalizada</span>
         <span><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> Respuesta en menos de 24 h</span>
         <span><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> Concierge 24/7</span>
         <span><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> Diseño a medida</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="destinos" id="destinos">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Destinos destacados</h2>
+        <p>Inspírate en algunos de los paraísos que diseñamos a tu medida.</p>
+      </div>
+      <div class="deal-grid">
+        <article class="deal">
+          <div class="deal-media">
+            <span class="deal-tag">Maldivas</span>
+            <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=700&q=80" alt="Villas sobre el agua en Maldivas" width="700" height="480" loading="lazy" decoding="async">
+          </div>
+          <div class="deal-body">
+            <h3>Villas sobre el agua</h3>
+            <p>Privacidad total y atardeceres infinitos sobre el océano.</p>
+            <a class="deal-cta" href="https://wa.me/523334414425?text=Hola%20Sivantur%21%20Quiero%20cotizar%20mi%20luna%20de%20miel%20en%20Maldivas." target="_blank" rel="noopener noreferrer">Cotizar</a>
+          </div>
+        </article>
+        <article class="deal">
+          <div class="deal-media">
+            <span class="deal-tag">Santorini</span>
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=700&q=80" alt="Santorini, Grecia" width="700" height="480" loading="lazy" decoding="async">
+          </div>
+          <div class="deal-body">
+            <h3>Europa romántica</h3>
+            <p>Cúpulas blancas, mar Egeo y atardeceres de postal.</p>
+            <a class="deal-cta" href="https://wa.me/523334414425?text=Hola%20Sivantur%21%20Quiero%20cotizar%20mi%20luna%20de%20miel%20en%20Santorini." target="_blank" rel="noopener noreferrer">Cotizar</a>
+          </div>
+        </article>
+        <article class="deal">
+          <div class="deal-media">
+            <span class="deal-tag">Cancún</span>
+            <img src="https://images.unsplash.com/photo-1510097467424-192d713fd8b2?auto=format&fit=crop&w=700&q=80" alt="Zona hotelera de Cancún" width="700" height="480" loading="lazy" decoding="async">
+          </div>
+          <div class="deal-body">
+            <h3>Caribe mexicano</h3>
+            <p>Playas turquesa, hoteles 5 estrellas y todo resuelto.</p>
+            <a class="deal-cta" href="https://wa.me/523334414425?text=Hola%20Sivantur%21%20Quiero%20cotizar%20mi%20luna%20de%20miel%20en%20Cancun." target="_blank" rel="noopener noreferrer">Cotizar</a>
+          </div>
+        </article>
+        <article class="deal">
+          <div class="deal-media">
+            <span class="deal-tag">Bali</span>
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=700&q=80" alt="Templo de Bali" width="700" height="480" loading="lazy" decoding="async">
+          </div>
+          <div class="deal-body">
+            <h3>Isla de los dioses</h3>
+            <p>Templos, selva, spa de lujo y experiencias únicas.</p>
+            <a class="deal-cta" href="https://wa.me/523334414425?text=Hola%20Sivantur%21%20Quiero%20cotizar%20mi%20luna%20de%20miel%20en%20Bali." target="_blank" rel="noopener noreferrer">Cotizar</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -272,7 +380,7 @@
     </div>
   </section>
 
-  <section class="pillars">
+  <section class="pillars" id="experiencia">
     <div class="wrap">
       <div class="section-head">
         <h2>Cuatro detalles que lo cambian todo</h2>
@@ -310,7 +418,7 @@
     </div>
   </section>
 
-  <section class="steps">
+  <section class="steps" id="como-funciona">
     <div class="wrap steps-grid">
       <div class="steps-media">
         <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80" alt="Pareja de recién casados disfrutando su luna de miel" width="1000" height="800" loading="lazy" decoding="async">
@@ -361,6 +469,13 @@
         <a href="terminos.html">Términos y Condiciones</a>
       </div>
       <div class="footer-col">
+        <h4>Destinos</h4>
+        <a href="#destinos">Maldivas</a>
+        <a href="#destinos">Santorini</a>
+        <a href="#destinos">Cancún</a>
+        <a href="#destinos">Bali</a>
+      </div>
+      <div class="footer-col">
         <h4>Contacto</h4>
         <a href="https://wa.me/523334414425" target="_blank" rel="noopener noreferrer">WhatsApp: +52 33 3441 4425</a>
         <a href="mailto:reservaciones@sivantur.com">reservaciones@sivantur.com</a>
@@ -398,6 +513,11 @@
   fecha.addEventListener('input',update);
   pax.addEventListener('change',update);
   cta.addEventListener('click',update);
+  var tabs=document.querySelectorAll('.search-tabs .tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('active');});
+    t.classList.add('active');
+  });});
   update();
 })();
 </script>
