@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-x: none;
+  }
+
+  body {
+    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 3px solid #38BDF8;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+/* ---------- Mobile: evita el zoom automático de iOS en formularios ---------- */
+@media (max-width: 640px) {
+  input:not([type='checkbox']):not([type='radio']),
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  /* Legibilidad: sube los badges diminutos */
+  .text-\[8px\],
+  .text-\[9px\] {
+    font-size: 10px;
+  }
+}
+
+/* ---------- Botones flotantes con safe-area (notch / home indicator) ---------- */
+@media (max-width: 767px) {
+  .floating-bottom { bottom: calc(6rem + env(safe-area-inset-bottom)); }
+  .floating-panel { bottom: calc(10.5rem + env(safe-area-inset-bottom)); }
+}
+@media (min-width: 768px) {
+  .floating-bottom { bottom: calc(1.5rem + env(safe-area-inset-bottom)); }
+  .floating-panel { bottom: calc(6rem + env(safe-area-inset-bottom)); }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-brand-whitePure/95 backdrop-blur-md rounded-2xl border border-brand-lightBlue shadow-2xl;
+  }
+}
+
+/* ---------- Scroll reveal ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  * { animation-duration: 0.001ms !important; }
+}
+
+/* ---------- Ruta animada (línea del itinerario) ---------- */
+@keyframes dashFlow {
+  to { stroke-dashoffset: -800; }
+}
+.route-line {
+  stroke-dasharray: 6 10;
+  animation: dashFlow 24s linear infinite;
+}
+
+/* ---------- Pulse ---------- */
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .4; transform: scale(1.6); }
+}
+.pulse-dot { animation: pulseDot 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+
+@keyframes pingSoft {
+  0% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.5); }
+  100% { box-shadow: 0 0 0 14px rgba(56, 189, 248, 0); }
+}
+.ping-soft { animation: pingSoft 2s infinite; }
+
+/* ---------- Fade in ---------- */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in-on-load { animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+/* ---------- Custom scrollbar ---------- */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #F8FAFC; }
+::-webkit-scrollbar-thumb { background: #005CFC; border-radius: 3px; }
+
+/* ---------- Wizard steps ---------- */
+.wizard-step { display: none; }
+.wizard-step.active { display: block; animation: fadeUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+/* ---------- Chat concierge ---------- */
+.chat-bubble-in { animation: fadeUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.chat-scroll::-webkit-scrollbar { width: 4px; }
+.chat-scroll::-webkit-scrollbar-thumb { background: #CBD5E1; }
+
+/* ---------- Radio cards del wizard ---------- */
+.mode-card {
+  cursor: pointer;
+  transition: all .25s ease;
+}
+.mode-card.selected {
+  border-color: #005CFC;
+  background-color: #F1F5F9;
+  box-shadow: 0 0 0 1px #005CFC;
+}
+
+/* ---------- Print: solo el Pase de Ruta ---------- */
+@media print {
+  body * { visibility: hidden; }
+  #paseRutaPrintable, #paseRutaPrintable * { visibility: visible; }
+  #paseRutaPrintable { position: absolute; inset: 0; width: 100%; box-shadow: none !important; }
+  .no-print { display: none !important; }
+}
+.pase-bar {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}

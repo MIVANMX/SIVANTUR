@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output (se compila en Cloudflare Pages)
+dist/
+tmp/
+
+# Cloudflare / local tooling
+.wrangler/
+.dev.vars
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db

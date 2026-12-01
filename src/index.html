@@ -1,0 +1,1780 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO & Positioning -->
+  <title>Sivantur · Controlador de Viajes | Viajes a Medida y Rutas por México</title>
+  <meta name="description" content="Sivantur es un controlador de viajes en México. Diseñamos viajes a medida por México y el mundo: rutas, hoteles, paradas, kilómetros, tiempos de manejo y traslados. También paquetes seleccionados con tarifas de mayorista.">
+  <meta name="keywords" content="planificador de viajes México, viajes a medida, diseño de viajes personalizados, rutas por México, pueblos mágicos, paquetes de viaje, agencia de viajes México, Sivantur">
+  <meta name="author" content="Sivantur">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.sivantur.com">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/monogram.png">
+  <link rel="apple-touch-icon" href="assets/monogram.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sivantur · Controlador de Viajes | Viajes a Medida y Rutas por México">
+  <meta property="og:description" content="Tú eliges el destino. Nosotros diseñamos cada kilómetro. Rutas, hoteles, paradas y traslados pensados para ti.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://www.sivantur.com">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sivantur · Controlador de Viajes">
+  <meta name="twitter:description" content="Viajes a medida por México y el mundo. Rutas, hoteles, paradas y traslados diseñados para ti.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Compiled Tailwind (inlined at build time) -->
+  <!-- TAILWIND:STYLE --><style></style><!-- /TAILWIND:STYLE -->
+
+  <!-- Structured Data: TravelAgency (sin calificaciones inventadas) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TravelAgency",
+      "name": "Sivantur · Controlador de Viajes",
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+      "description": "Controlador de viajes en México. Diseñamos viajes a medida por México y el mundo: rutas, hoteles, paradas, kilómetros, tiempos de manejo y traslados. Paquetes seleccionados con tarifas de mayorista.",
+      "url": "https://www.sivantur.com",
+      "telephone": "+523334414425",
+      "priceRange": "$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Ávila Camacho 222-A",
+        "addressLocality": "Tecalitlán, Jalisco",
+        "postalCode": "49900",
+        "addressCountry": "MX"
+      }
+    }
+  </script>
+
+  <!-- Structured Data: FAQPage -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué incluye un viaje a medida?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Un viaje a medida incluye la ruta día por día, las paradas, los kilómetros y tiempos de manejo estimados, la selección de hoteles, los traslados y las actividades. Tú nos dices qué quieres vivir y nosotros diseñamos cada detalle." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Venden vuelos?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No vendemos vuelos sueltos. Nos encargamos de todo lo que pasa en tierra: rutas, hoteles, paradas, traslados y actividades. Tu vuelo lo gestionas con la aerolínea o agencia de tu preferencia." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta el diseño?",
+          "acceptedAnswer": { "@type": "Answer", "text": "El costo del diseño depende de la complejidad del viaje. Te lo cotizamos en pesos mexicanos (MXN) antes de empezar y se muestra siempre como 'desde' y sujeto a disponibilidad. Contáctanos para una propuesta sin compromiso." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo pago?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Trabajamos con métodos de pago seguros en México. Te detallamos las opciones (transferencia, depósito o tarjeta) en tu propuesta formal antes de confirmar cualquier reserva." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si algo falla durante mi viaje?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Durante tu viaje tienes un asistente disponible 24/7 que reacomoda traslados, ajusta paradas o resuelve imprevistos al instante para que no pierdas tiempo ni tranquilidad." }
+        }
+      ]
+    }
+  </script>
+
+  <!-- Structured Data: ItemList de rutas y paquetes -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Rutas por México y Paquetes Sivantur",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Bajío Pueblos Mágicos" },
+        { "@type": "ListItem", "position": 2, "name": "Valle de Guadalupe" },
+        { "@type": "ListItem", "position": 3, "name": "Yucatán y Riviera Maya" },
+        { "@type": "ListItem", "position": 4, "name": "Chiapas" },
+        { "@type": "ListItem", "position": 5, "name": "Paquete Bajío Pueblos Mágicos" },
+        { "@type": "ListItem", "position": 6, "name": "Paquete Yucatán Esencial" },
+        { "@type": "ListItem", "position": 7, "name": "Paquete Valle de Guadalupe" }
+      ]
+    }
+  </script>
+</head>
+<body class="overflow-x-hidden selection:bg-brand-blue selection:text-white">
+
+  <!-- ============ HEADER ============ -->
+  <header class="sticky top-0 z-50 bg-brand-whitePure/90 backdrop-blur-md border-b border-brand-lightBlue transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+
+        <a href="#" class="flex items-center group" aria-label="Sivantur, inicio">
+          <img src="assets/logo.png" alt="Sivantur · Controlador de Viajes" class="h-9 sm:h-11 w-auto transition-transform duration-300 group-hover:scale-105" width="401" height="171">
+        </a>
+
+        <nav class="hidden lg:flex space-x-8 items-center font-semibold text-[13px] uppercase tracking-wider text-brand-navy" aria-label="Navegación principal">
+          <a href="#amedida" class="hover:text-brand-blue transition-colors duration-200 py-2">Viajes a Medida</a>
+          <a href="#rutas-mexico" class="hover:text-brand-blue transition-colors duration-200 py-2">Rutas México</a>
+          <a href="#paquetes" class="hover:text-brand-blue transition-colors duration-200 py-2">Paquetes</a>
+          <a href="#metodo" class="hover:text-brand-blue transition-colors duration-200 py-2">Método</a>
+          <a href="#cuaderno" class="hover:text-brand-blue transition-colors duration-200 py-2">Cuaderno</a>
+          <a href="#disenar" class="bg-brand-navy text-white px-5 py-3 rounded-md hover:bg-brand-blue transition-all duration-300 shadow-sm shadow-brand-navy/10 hover:shadow-brand-blue/20">Diseñar mi Viaje</a>
+        </nav>
+
+        <button id="mobile-menu-btn" class="lg:hidden text-brand-navy focus:outline-none p-2 border border-brand-lightBlue rounded-lg hover:bg-brand-lightBlue transition-colors" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="w-6 h-6" id="menu-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+          <svg class="w-6 h-6 hidden" id="close-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="hidden lg:hidden bg-brand-whitePure border-t border-brand-lightBlue">
+      <div class="px-6 py-6 space-y-3 font-semibold uppercase tracking-wider text-brand-navy text-[13px]">
+        <a href="#amedida" class="block py-2.5 px-3 rounded-lg hover:bg-brand-lightBlue hover:text-brand-blue transition-all">Viajes a Medida</a>
+        <a href="#rutas-mexico" class="block py-2.5 px-3 rounded-lg hover:bg-brand-lightBlue hover:text-brand-blue transition-all">Rutas México</a>
+        <a href="#paquetes" class="block py-2.5 px-3 rounded-lg hover:bg-brand-lightBlue hover:text-brand-blue transition-all">Paquetes</a>
+        <a href="#metodo" class="block py-2.5 px-3 rounded-lg hover:bg-brand-lightBlue hover:text-brand-blue transition-all">Método</a>
+        <a href="#cuaderno" class="block py-2.5 px-3 rounded-lg hover:bg-brand-lightBlue hover:text-brand-blue transition-all">Cuaderno</a>
+        <div class="pt-4">
+          <a href="#disenar" class="block w-full bg-brand-blue text-white py-3.5 rounded-lg text-center font-bold tracking-wider hover:bg-brand-navy transition-all shadow-md shadow-brand-blue/15">DISEÑAR MI VIAJE</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO + WIZARD ============ -->
+  <section id="disenar" class="relative min-h-[70vh] sm:min-h-[78vh] flex items-center bg-brand-navy text-white overflow-hidden py-10 sm:py-12">
+    <div class="absolute inset-0 bg-cover bg-center z-0 filter brightness-[0.8] saturate-[0.95]"
+         style="background-image: url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1920&q=80');"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-brand-navyDark via-brand-navy/85 to-brand-navyDark/20 z-10"></div>
+    <div class="absolute inset-0 opacity-15 pointer-events-none z-10" style="background-image: radial-gradient(rgba(56, 189, 248, 0.4) 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+    <div class="relative z-20 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 w-full fade-in-on-load">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start lg:items-center">
+
+        <!-- Copy -->
+        <div class="lg:col-span-6 space-y-5 pt-8 lg:pt-0">
+          <div class="inline-flex items-center gap-2 bg-brand-blue/20 border border-brand-blue/40 px-3 py-1.5 rounded-full text-xs font-semibold tracking-wider text-brand-accent uppercase">
+            <span class="w-2 h-2 rounded-full bg-brand-accent animate-ping"></span>
+            Controlador de Viajes · México y el mundo
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]">
+            Tú eliges el destino.
+            <br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-brand-blue">Nosotros diseñamos cada kilómetro.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-brand-lightBlue/90 font-light max-w-xl leading-relaxed">
+            Rutas, hoteles, paradas y traslados pensados para ti. Viajes a medida por México y el mundo, o paquetes seleccionados con tarifas de mayorista. Del primer kilómetro al último, controlamos cada detalle de tu ruta.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-5 text-xs font-semibold text-brand-lightBlue/70 tracking-widest uppercase">
+            <div class="flex items-center gap-2"><svg class="w-4 h-4 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg> Respuesta en 24 h</div>
+            <div class="flex items-center gap-2"><svg class="w-4 h-4 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg> Soporte en viaje</div>
+            <div class="flex items-center gap-2"><svg class="w-4 h-4 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg> Tarifas de mayorista</div>
+          </div>
+        </div>
+
+        <!-- Wizard: Diseñador de viaje -->
+        <div class="lg:col-span-6">
+          <div class="glass-card p-5 sm:p-6 text-brand-navy relative overflow-hidden" id="wizardCard">
+            <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brand-blue via-brand-accent to-brand-blue"></div>
+
+            <div class="flex justify-between items-center mb-5">
+              <h2 class="font-bold text-lg tracking-wide uppercase text-brand-navy">Diseña tu viaje</h2>
+              <span class="text-[10px] bg-brand-lightBlue text-brand-blue font-bold px-2.5 py-1 rounded-md tracking-wider uppercase">5 pasos · 2 min</span>
+            </div>
+
+            <!-- Progress -->
+            <div class="flex items-center gap-2 mb-6" aria-hidden="true">
+              <div id="progress-track" class="flex-1 h-1.5 bg-brand-lightBlue rounded-full overflow-hidden">
+                <div id="progress-bar" class="h-full bg-brand-blue rounded-full transition-all duration-500" style="width:20%"></div>
+              </div>
+              <span id="step-counter" class="text-[10px] font-bold text-brand-slate">1 / 5</span>
+            </div>
+
+            <form id="viajeWizard" novalidate>
+
+              <!-- PASO 1: ¿Qué buscas? -->
+              <div class="wizard-step active space-y-4" data-step="1">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1.5">¿Qué buscas?</span>
+                <div class="space-y-2.5">
+                  <button type="button" data-modo="A medida" class="mode-card w-full text-left bg-brand-lightBlue border border-slate-200 rounded-xl p-4 hover:border-brand-blue">
+                    <span class="block font-extrabold text-sm text-brand-navy">Viaje a Medida</span>
+                    <span class="block text-[11px] text-brand-slate mt-0.5 leading-snug">"Quiero conocer X" → diseñamos la ruta día por día: paradas, km, tiempos, hoteles y actividades.</span>
+                  </button>
+                  <button type="button" data-modo="Paquete seleccionado" class="mode-card w-full text-left bg-brand-lightBlue border border-slate-200 rounded-xl p-4 hover:border-brand-blue">
+                    <span class="block font-extrabold text-sm text-brand-navy">Paquete Seleccionado</span>
+                    <span class="block text-[11px] text-brand-slate mt-0.5 leading-snug">Ya armado con tarifas de mayorista y seleccionado por nuestro equipo. Listo para viajar.</span>
+                  </button>
+                  <button type="button" data-modo="Asesórame" class="mode-card w-full text-left bg-brand-lightBlue border border-slate-200 rounded-xl p-4 hover:border-brand-blue">
+                    <span class="block font-extrabold text-sm text-brand-navy">Asesórame</span>
+                    <span class="block text-[11px] text-brand-slate mt-0.5 leading-snug">Aún no sé a dónde ir. Cuéntame tus gustos y te propongo rutas.</span>
+                  </button>
+                </div>
+                <button type="button" onclick="wizardNext(2)" class="w-full bg-brand-blue hover:bg-brand-navy text-white font-bold py-3.5 px-4 rounded-lg transition-all duration-300 shadow-md shadow-brand-blue/20 flex items-center justify-center gap-2 tracking-wider text-xs uppercase mt-1">
+                  Continuar
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </button>
+              </div>
+
+              <!-- PASO 2: Destino y fechas -->
+              <div class="wizard-step space-y-4" data-step="2">
+                <div>
+                  <label for="w-destino" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Destino</label>
+                  <input type="text" id="w-destino" list="destinosLista" autocomplete="off"
+                         class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-3 py-3 text-xs font-semibold text-brand-navy placeholder-slate-400 focus:border-brand-blue transition-all"
+                         placeholder="Escribe tu destino (ej. París, Tokio, San Miguel)">
+                  <datalist id="destinosLista">
+                    <option value="Bajío Pueblos Mágicos"></option>
+                    <option value="Valle de Guadalupe"></option>
+                    <option value="Yucatán y Riviera Maya"></option>
+                    <option value="Chiapas"></option>
+                    <option value="Japón Imperial"></option>
+                    <option value="Andes y Cusco"></option>
+                    <option value="Tanzania y Zanzíbar"></option>
+                    <option value="Mediterráneo y Positano"></option>
+                    <option value="París, Francia"></option>
+                    <option value="Roma, Italia"></option>
+                    <option value="Venecia, Italia"></option>
+                    <option value="Florencia, Italia"></option>
+                    <option value="Barcelona, España"></option>
+                    <option value="Madrid, España"></option>
+                    <option value="Lisboa, Portugal"></option>
+                    <option value="Oporto, Portugal"></option>
+                    <option value="Santorini, Grecia"></option>
+                    <option value="Atenas, Grecia"></option>
+                    <option value="Croacia · Dalmacia"></option>
+                    <option value="Estambul, Turquía"></option>
+                    <option value="Londres, Reino Unido"></option>
+                    <option value="Ámsterdam, Países Bajos"></option>
+                    <option value="Praga, Chequia"></option>
+                    <option value="Suiza · Alpes"></option>
+                    <option value="Islandia · Reikiavik"></option>
+                    <option value="Noruega · Fiordos"></option>
+                    <option value="Tokio, Japón"></option>
+                    <option value="Osaka, Japón"></option>
+                    <option value="Seúl, Corea"></option>
+                    <option value="Pekín, China"></option>
+                    <option value="Singapur"></option>
+                    <option value="Bangkok, Tailandia"></option>
+                    <option value="Hanói, Vietnam"></option>
+                    <option value="Bali, Indonesia"></option>
+                    <option value="Maldivas"></option>
+                    <option value="Nueva York, EUA"></option>
+                    <option value="Los Ángeles, EUA"></option>
+                    <option value="Orlando, EUA"></option>
+                    <option value="Miami, EUA"></option>
+                    <option value="Chicago, EUA"></option>
+                    <option value="Hawái, EUA"></option>
+                    <option value="Vancouver, Canadá"></option>
+                    <option value="Toronto, Canadá"></option>
+                    <option value="Buenos Aires, Argentina"></option>
+                    <option value="Bariloche, Argentina"></option>
+                    <option value="Río de Janeiro, Brasil"></option>
+                    <option value="Santiago de Chile"></option>
+                    <option value="San Pedro de Atacama, Chile"></option>
+                    <option value="Montevideo, Uruguay"></option>
+                    <option value="Cartagena, Colombia"></option>
+                    <option value="Medellín, Colombia"></option>
+                    <option value="Lima, Perú"></option>
+                    <option value="Quito, Ecuador"></option>
+                    <option value="Islas Galápagos, Ecuador"></option>
+                    <option value="Salar de Uyuni, Bolivia"></option>
+                    <option value="Ciudad de Panamá"></option>
+                    <option value="San José, Costa Rica"></option>
+                    <option value="Antigua, Guatemala"></option>
+                    <option value="Punta Cana, República Dominicana"></option>
+                    <option value="San Juan, Puerto Rico"></option>
+                    <option value="Marrakech, Marruecos"></option>
+                    <option value="El Cairo, Egipto"></option>
+                    <option value="Ciudad del Cabo, Sudáfrica"></option>
+                    <option value="Kenia · Masái Mara"></option>
+                    <option value="Sídney, Australia"></option>
+                    <option value="Nueva Zelanda"></option>
+                  </datalist>
+                  <p class="text-[9px] text-brand-slate mt-1 font-medium">Escribe cualquier destino del mundo o elige una sugerencia.</p>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label for="w-desde" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Salida</label>
+                    <input type="date" id="w-desde" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-3 py-3 text-xs font-semibold text-brand-navy focus:border-brand-blue transition-all">
+                  </div>
+                  <div>
+                    <label for="w-hasta" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Regreso</label>
+                    <input type="date" id="w-hasta" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-3 py-3 text-xs font-semibold text-brand-navy focus:border-brand-blue transition-all">
+                  </div>
+                </div>
+                <label class="flex items-center gap-2.5 text-[11px] font-semibold text-brand-slate cursor-pointer">
+                  <input type="checkbox" id="w-flexible" class="w-4 h-4 accent-brand-blue">
+                  Aún no tengo fechas (fechas flexibles)
+                </label>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label for="w-adultos" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Adultos</label>
+                    <select id="w-adultos" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-3 py-3 text-xs font-semibold text-brand-navy focus:border-brand-blue appearance-none transition-all">
+                      <option value="1">1</option><option value="2" selected>2</option><option value="3">3</option>
+                      <option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7+">7+</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="w-ninos" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Niños</label>
+                    <select id="w-ninos" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-3 py-3 text-xs font-semibold text-brand-navy focus:border-brand-blue appearance-none transition-all">
+                      <option value="0" selected>0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4+">4+</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="flex gap-3 mt-1">
+                  <button type="button" onclick="wizardBack(1)" class="w-1/3 bg-brand-lightBlue hover:bg-slate-200 text-brand-navy font-bold py-3.5 rounded-lg text-xs uppercase tracking-wider transition-all">Atrás</button>
+                  <button type="button" onclick="validarDestino()" class="flex-1 bg-brand-blue hover:bg-brand-navy text-white font-bold py-3.5 px-4 rounded-lg transition-all duration-300 shadow-md shadow-brand-blue/20 flex items-center justify-center gap-2 tracking-wider text-xs uppercase">
+                    Continuar
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- PASO 3: Ritmo, hospedaje, presupuesto -->
+              <div class="wizard-step space-y-4" data-step="3">
+                <div>
+                  <label for="w-ritmo" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Ritmo del viaje</label>
+                  <select id="w-ritmo" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-3 py-3 text-xs font-semibold text-brand-navy focus:border-brand-blue appearance-none transition-all">
+                    <option value="Relajado">Relajado · sin prisas</option>
+                    <option value="Equilibrado" selected>Equilibrado · buen balance</option>
+                    <option value="Intenso">Intenso · aprovechar cada día</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="w-hospedaje" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Estilo de hospedaje</label>
+                  <select id="w-hospedaje" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-3 py-3 text-xs font-semibold text-brand-navy focus:border-brand-blue appearance-none transition-all">
+                    <option value="Hotel con encanto">Hotel con encanto</option>
+                    <option value="Familiar premium">Familiar premium</option>
+                    <option value="Resort">Resort</option>
+                    <option value="Lodge de naturaleza">Lodge de naturaleza</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="w-budget" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Presupuesto por persona (MXN)</label>
+                  <select id="w-budget" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-3 py-3 text-xs font-semibold text-brand-navy focus:border-brand-blue appearance-none transition-all">
+                    <option value="$5,000 – $10,000">$5,000 – $10,000 MXN</option>
+                    <option value="$10,000 – $20,000">$10,000 – $20,000 MXN</option>
+                    <option value="$20,000 – $35,000">$20,000 – $35,000 MXN</option>
+                    <option value="$35,000+">$35,000+ MXN</option>
+                  </select>
+                </div>
+                <div>
+                  <span class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1.5">Qué te emociona</span>
+                  <div id="interests" class="flex flex-wrap gap-2">
+                    <button type="button" data-chip="Gastronomía" class="chip-pill bg-brand-lightBlue border border-slate-200 text-brand-navy text-[10px] font-bold px-3 py-2 rounded-full hover:border-brand-blue transition-all" aria-pressed="false">Gastronomía</button>
+                    <button type="button" data-chip="Cultura e historia" class="chip-pill bg-brand-lightBlue border border-slate-200 text-brand-navy text-[10px] font-bold px-3 py-2 rounded-full hover:border-brand-blue transition-all" aria-pressed="false">Cultura e historia</button>
+                    <button type="button" data-chip="Naturaleza" class="chip-pill bg-brand-lightBlue border border-slate-200 text-brand-navy text-[10px] font-bold px-3 py-2 rounded-full hover:border-brand-blue transition-all" aria-pressed="false">Naturaleza</button>
+                    <button type="button" data-chip="Pueblos Mágicos" class="chip-pill bg-brand-lightBlue border border-slate-200 text-brand-navy text-[10px] font-bold px-3 py-2 rounded-full hover:border-brand-blue transition-all" aria-pressed="false">Pueblos Mágicos</button>
+                    <button type="button" data-chip="Aventura" class="chip-pill bg-brand-lightBlue border border-slate-200 text-brand-navy text-[10px] font-bold px-3 py-2 rounded-full hover:border-brand-blue transition-all" aria-pressed="false">Aventura</button>
+                    <button type="button" data-chip="Playas y descanso" class="chip-pill bg-brand-lightBlue border border-slate-200 text-brand-navy text-[10px] font-bold px-3 py-2 rounded-full hover:border-brand-blue transition-all" aria-pressed="false">Playas y descanso</button>
+                  </div>
+                </div>
+                <div class="flex gap-3 mt-1">
+                  <button type="button" onclick="wizardBack(2)" class="w-1/3 bg-brand-lightBlue hover:bg-slate-200 text-brand-navy font-bold py-3.5 rounded-lg text-xs uppercase tracking-wider transition-all">Atrás</button>
+                  <button type="button" onclick="wizardNext(4)" class="flex-1 bg-brand-blue hover:bg-brand-navy text-white font-bold py-3.5 px-4 rounded-lg transition-all duration-300 shadow-md shadow-brand-blue/20 flex items-center justify-center gap-2 tracking-wider text-xs uppercase">
+                    Continuar
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- PASO 4: Movilidad -->
+              <div class="wizard-step space-y-4" data-step="4">
+                <div>
+                  <label for="w-llega" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Cómo llegas al destino</label>
+                  <select id="w-llega" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-3 py-3 text-xs font-semibold text-brand-navy focus:border-brand-blue appearance-none transition-all">
+                    <option value="Vuelo propio">Vuelo propio (yo lo gestiono)</option>
+                    <option value="Auto propio">Auto propio (road trip)</option>
+                    <option value="Necesito renta de auto">Necesito renta de auto</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="w-moverse" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Cómo te mueves en el destino</label>
+                  <select id="w-moverse" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-3 py-3 text-xs font-semibold text-brand-navy focus:border-brand-blue appearance-none transition-all">
+                    <option value="Chofer privado">Chofer privado</option>
+                    <option value="Auto rentado">Auto rentado</option>
+                    <option value="Tren">Tren</option>
+                    <option value="Combinado">Combinado (te recomendamos)</option>
+                  </select>
+                </div>
+                <div class="bg-brand-lightBlue border border-slate-200 rounded-lg p-4 text-[11px] text-brand-slate leading-relaxed">
+                  <span class="font-bold text-brand-blue uppercase tracking-wider text-[10px] block mb-1">Nota de controlador</span>
+                  Te sugerimos la movilidad ideal según la ruta, las distancias reales y los tiempos de manejo. Si algo cambia en el camino, lo ajustamos al instante.
+                </div>
+                <div class="flex gap-3 mt-1">
+                  <button type="button" onclick="wizardBack(3)" class="w-1/3 bg-brand-lightBlue hover:bg-slate-200 text-brand-navy font-bold py-3.5 rounded-lg text-xs uppercase tracking-wider transition-all">Atrás</button>
+                  <button type="button" onclick="wizardNext(5)" class="flex-1 bg-brand-blue hover:bg-brand-navy text-white font-bold py-3.5 px-4 rounded-lg transition-all duration-300 shadow-md shadow-brand-blue/20 flex items-center justify-center gap-2 tracking-wider text-xs uppercase">
+                    Continuar
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- PASO 5: Contacto -->
+              <div class="wizard-step space-y-4" data-step="5">
+                <div>
+                  <label for="w-nombre" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Nombre completo</label>
+                  <input type="text" id="w-nombre" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-4 py-3 text-xs font-semibold text-brand-navy placeholder-slate-400 focus:border-brand-blue transition-all" placeholder="Ej. María Fernández">
+                </div>
+                <div>
+                  <label for="w-email" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">Correo</label>
+                  <input type="email" id="w-email" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-4 py-3 text-xs font-semibold text-brand-navy placeholder-slate-400 focus:border-brand-blue transition-all" placeholder="maria@correo.com">
+                </div>
+                <div>
+                  <label for="w-whatsapp" class="block text-[10px] font-bold uppercase tracking-wider text-brand-slate mb-1">WhatsApp</label>
+                  <input type="tel" id="w-whatsapp" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-4 py-3 text-xs font-semibold text-brand-navy placeholder-slate-400 focus:border-brand-blue transition-all" placeholder="+52 55 5555 5555">
+                </div>
+                <label class="flex items-start gap-2.5 text-[11px] font-semibold text-brand-slate cursor-pointer leading-snug">
+                  <input type="checkbox" id="w-privacidad" class="w-4 h-4 accent-brand-blue mt-0.5">
+                  <span>Acepto el <a href="aviso-privacidad.html" target="_blank" class="text-brand-blue underline font-bold">Aviso de Privacidad</a> de Sivantur. (Requerido)</span>
+                </label>
+                <div class="flex gap-3 mt-1">
+                  <button type="button" onclick="wizardBack(4)" class="w-1/3 bg-brand-lightBlue hover:bg-slate-200 text-brand-navy font-bold py-3.5 rounded-lg text-xs uppercase tracking-wider transition-all">Atrás</button>
+                  <button type="submit" class="flex-1 bg-brand-blue hover:bg-brand-navy text-white font-bold py-3.5 px-4 rounded-lg transition-all duration-300 shadow-md shadow-brand-blue/20 flex items-center justify-center gap-2 tracking-wider text-xs uppercase">
+                    Recibir Propuesta
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                  </button>
+                </div>
+                <p class="text-[9px] text-brand-slate text-center mt-2 font-medium tracking-wide">
+                  🔒 Recibirás tu propuesta por WhatsApp y correo. Sin spam, sin compromiso.
+                </p>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CÓMO TE AYUDAMOS ============ -->
+  <section id="amedida" class="py-14 lg:py-20 bg-brand-whitePure relative overflow-hidden">
+    <div class="absolute -top-40 -right-40 w-96 h-96 bg-brand-lightBlue rounded-full blur-3xl opacity-60"></div>
+
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 relative z-10">
+      <div class="text-center max-w-3xl mx-auto mb-8">
+        <span class="text-[11px] tracking-[0.25em] text-brand-blue font-bold uppercase block mb-2">CÓMO TE AYUDAMOS</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy">Dos formas de viajar con nosotros</h2>
+        <p class="text-sm text-brand-slate mt-4 leading-relaxed max-w-xl mx-auto font-normal">
+          Diseñamos tu ruta desde cero o te entregamos un viaje ya seleccionado. Tú decides cuánto quieres participar.
+        </p>
+        <div class="w-12 h-1 bg-brand-blue mx-auto mt-6 rounded"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        <!-- A Medida -->
+        <article class="bg-brand-navy text-white rounded-3xl p-6 sm:p-8 relative overflow-hidden shadow-xl reveal">
+          <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brand-accent to-brand-blue"></div>
+          <div class="w-14 h-14 rounded-2xl bg-brand-blue/20 border border-brand-blue/40 flex items-center justify-center mb-6">
+            <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.4-5.4a2 2 0 010-2.8l8.9-8.9a2 2 0 012.8 0l5.4 5.4a2 2 0 010 2.8l-8.9 8.9a2 2 0 01-2.8 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M4 20h16"></path></svg>
+          </div>
+          <span class="text-[10px] tracking-widest text-brand-accent font-bold uppercase">Servicio estrella</span>
+          <h3 class="font-extrabold text-2xl mt-2 mb-4">Viajes a Medida</h3>
+          <p class="text-brand-lightBlue/80 text-sm leading-relaxed mb-6">
+            Tú me dices "quiero conocer X" y diseñamos el viaje completo: la ruta día por día, las paradas, los kilómetros, los tiempos de manejo, los hoteles y las actividades.
+          </p>
+          <ul class="space-y-3 text-xs text-brand-lightBlue/90 font-semibold">
+            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-accent"></span>Ruta diseñada desde cero, a tu medida</li>
+            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-accent"></span>Kilómetros y tiempos de manejo reales</li>
+            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-accent"></span>Hoteles verificados y traslados coordinados</li>
+            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-accent"></span>Acompañamiento 24/7 durante el viaje</li>
+          </ul>
+          <a href="#disenar" onclick="selectModo('A medida')" class="inline-block mt-8 bg-brand-blue hover:bg-brand-accent hover:text-brand-navy text-white font-bold py-3.5 px-8 rounded-xl transition-all duration-300 tracking-wider uppercase text-xs">
+            Diseñar mi viaje
+          </a>
+        </article>
+
+        <!-- Paquetes -->
+        <article class="bg-brand-whitePure border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm relative overflow-hidden reveal hover:shadow-xl transition-all duration-300">
+          <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brand-blue via-brand-accent to-brand-blue"></div>
+          <div class="w-14 h-14 rounded-2xl bg-brand-blue/10 flex items-center justify-center mb-6">
+            <svg class="w-7 h-7 text-brand-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path></svg>
+          </div>
+          <span class="text-[10px] tracking-widest text-brand-blue font-bold uppercase">Listos para viajar</span>
+          <h3 class="font-extrabold text-2xl mt-2 mb-4 text-brand-navy">Paquetes Seleccionados</h3>
+          <p class="text-brand-slate text-sm leading-relaxed mb-6">
+            Paquetes que nosotros mismos seleccionamos y armamos con tarifas de mayorista: hoteles verificados y rutas probadas.
+          </p>
+          <ul class="space-y-3 text-xs text-brand-slate font-semibold">
+            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-blue"></span>Seleccionados por nuestro equipo</li>
+            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-blue"></span>Tarifas de mayorista, sin intermediarios</li>
+            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-blue"></span>Precios "desde" en MXN, sujetos a disponibilidad</li>
+            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-blue"></span>Personalizables: agregamos noches o paradas</li>
+          </ul>
+          <a href="#paquetes" class="inline-block mt-8 bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-blue font-bold py-3.5 px-8 rounded-xl transition-all duration-300 tracking-wider uppercase text-xs">
+            Ver paquetes
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ASÍ SE VE UN VIAJE DISEÑADO ============ -->
+  <section id="asiseve" class="py-14 lg:py-20 bg-brand-lightBlue border-t border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 gap-6">
+        <div class="space-y-3">
+          <span class="text-[11px] tracking-[0.25em] text-brand-blue font-bold uppercase block">NUESTRO MÉTODO EN ACCIÓN</span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy">Así se ve un viaje diseñado por nosotros</h2>
+        </div>
+        <p class="text-brand-slate max-w-md text-sm leading-relaxed font-normal">
+          La Ruta del Bajío, ejemplo de nuestro método: cada día tiene su porqué, sus kilómetros y su tiempo de manejo. Los datos son estimados y se ajustan a tu ritmo.
+        </p>
+      </div>
+
+      <!-- Encabezado de ruta -->
+      <div class="bg-brand-whitePure rounded-2xl border border-slate-200 p-5 sm:p-6 mb-6 shadow-sm flex flex-col sm:flex-row sm:items-center gap-5 justify-between reveal">
+        <div>
+          <span class="text-[10px] text-brand-blue font-extrabold tracking-wider uppercase">Ruta del Bajío · 4 días / 3 noches</span>
+          <h3 class="font-extrabold text-xl text-brand-navy mt-1">CDMX → San Miguel de Allende → Guanajuato → Querétaro → CDMX</h3>
+          <p class="text-brand-slate text-xs mt-2">≈ 640 km totales · Pueblos Mágicos + 2 ciudades Patrimonio Mundial. Datos estimados; los ajustamos a tu ritmo en tu propuesta.</p>
+        </div>
+        <div class="grid grid-cols-3 gap-2 sm:flex sm:gap-3 text-center">
+          <div class="bg-brand-lightBlue rounded-xl px-2 sm:px-5 py-3"><span class="block font-extrabold text-lg text-brand-navy">4</span><span class="text-[9px] text-brand-slate uppercase font-bold">días</span></div>
+          <div class="bg-brand-lightBlue rounded-xl px-2 sm:px-5 py-3"><span class="block font-extrabold text-lg text-brand-navy">640</span><span class="text-[9px] text-brand-slate uppercase font-bold">km</span></div>
+          <div class="bg-brand-lightBlue rounded-xl px-2 sm:px-5 py-3"><span class="block font-extrabold text-lg text-brand-navy">~8h</span><span class="text-[9px] text-brand-slate uppercase font-bold">manejo</span></div>
+        </div>
+      </div>
+
+      <!-- Días -->
+      <div class="space-y-4">
+
+        <article class="bg-brand-whitePure rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm reveal">
+          <div class="flex items-start gap-5">
+            <div class="w-12 h-12 rounded-full bg-brand-blue text-white flex items-center justify-center font-black shrink-0">1</div>
+            <div class="flex-1">
+              <div class="flex flex-wrap items-center gap-2 mb-2">
+                <h4 class="font-extrabold text-lg text-brand-navy">CDMX → San Miguel de Allende</h4>
+                <span class="text-[9px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">270 km · ~3h 15m</span>
+              </div>
+              <p class="text-brand-slate text-xs leading-relaxed mb-3">Paradas: mirador al atardecer · cena en el centro histórico.</p>
+              <p class="text-brand-slate text-xs leading-relaxed mb-4">Hotel: <strong class="text-brand-navy">hotel con encanto en el Centro Histórico</strong>.</p>
+              <p class="text-[11px] bg-brand-lightBlue/70 border-l-2 border-brand-blue rounded-r-lg px-4 py-3 text-brand-navy leading-relaxed">
+                <strong>Por qué:</strong> instalarte en el corazón del pueblo para llegar a pie a todo y descansar antes de la ruta.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-brand-whitePure rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm reveal">
+          <div class="flex items-start gap-5">
+            <div class="w-12 h-12 rounded-full bg-brand-blue text-white flex items-center justify-center font-black shrink-0">2</div>
+            <div class="flex-1">
+              <div class="flex flex-wrap items-center gap-2 mb-2">
+                <h4 class="font-extrabold text-lg text-brand-navy">San Miguel de Allende (a pie)</h4>
+                <span class="text-[9px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">0 km · día libre de auto</span>
+              </div>
+              <p class="text-brand-slate text-xs leading-relaxed mb-3">Paradas: Parroquia de San Miguel Arcángel · taller de orfebrería · helados artesanales.</p>
+              <p class="text-brand-slate text-xs leading-relaxed mb-4">Hotel: <strong class="text-brand-navy">mismo hotel con encanto</strong>.</p>
+              <p class="text-[11px] bg-brand-lightBlue/70 border-l-2 border-brand-blue rounded-r-lg px-4 py-3 text-brand-navy leading-relaxed">
+                <strong>Por qué:</strong> San Miguel vive a pie. Un día sin auto te permite absorber el pueblo sin prisas.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-brand-whitePure rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm reveal">
+          <div class="flex items-start gap-5">
+            <div class="w-12 h-12 rounded-full bg-brand-blue text-white flex items-center justify-center font-black shrink-0">3</div>
+            <div class="flex-1">
+              <div class="flex flex-wrap items-center gap-2 mb-2">
+                <h4 class="font-extrabold text-lg text-brand-navy">San Miguel → Guanajuato</h4>
+                <span class="text-[9px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">100 km · ~1h 30m</span>
+              </div>
+              <p class="text-brand-slate text-xs leading-relaxed mb-3">Paradas: Mina de la Valenciana · Callejón del Beso · atardecer en el Pípila.</p>
+              <p class="text-brand-slate text-xs leading-relaxed mb-4">Hotel: <strong class="text-brand-navy">hotel histórico en el centro</strong>.</p>
+              <p class="text-[11px] bg-brand-lightBlue/70 border-l-2 border-brand-blue rounded-r-lg px-4 py-3 text-brand-navy leading-relaxed">
+                <strong>Por qué:</strong> contraste entre el arte de San Miguel y la historia minera de Guanajuato, con noche universitaria.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-brand-whitePure rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm reveal">
+          <div class="flex items-start gap-5">
+            <div class="w-12 h-12 rounded-full bg-brand-blue text-white flex items-center justify-center font-black shrink-0">4</div>
+            <div class="flex-1">
+              <div class="flex flex-wrap items-center gap-2 mb-2">
+                <h4 class="font-extrabold text-lg text-brand-navy">Guanajuato → Querétaro → CDMX</h4>
+                <span class="text-[9px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">270 km · ~4h con parada</span>
+              </div>
+              <p class="text-brand-slate text-xs leading-relaxed mb-3">Paradas: Acueducto y Centro Histórico de Querétaro · brunch en el Jardín Zenea.</p>
+              <p class="text-brand-slate text-xs leading-relaxed mb-4">Retorno a la CDMX por la tarde.</p>
+              <p class="text-[11px] bg-brand-lightBlue/70 border-l-2 border-brand-blue rounded-r-lg px-4 py-3 text-brand-navy leading-relaxed">
+                <strong>Por qué:</strong> cierras con una ciudad Patrimonio Mundial y regresas directo, sin kilómetros de más.
+              </p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="text-center mt-10">
+        <a href="#disenar" class="inline-block bg-brand-blue hover:bg-brand-navy text-white font-bold py-4 px-10 rounded-xl transition-all duration-300 tracking-widest uppercase text-xs shadow-md shadow-brand-blue/20">
+          Diseña tu propia ruta
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RUTAS POR MÉXICO ============ -->
+  <section id="rutas-mexico" class="py-14 lg:py-20 bg-brand-whitePure">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 gap-6">
+        <div class="space-y-3">
+          <span class="text-[11px] tracking-[0.25em] text-brand-blue font-bold uppercase block">NUESTRA ESPECIALIDAD</span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy">Rutas por México</h2>
+        </div>
+        <p class="text-brand-slate max-w-md text-sm leading-relaxed font-normal">
+          Road trips, Pueblos Mágicos y rutas regionales que conocemos kilómetro por kilómetro.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <!-- Ruta 1: Bajío -->
+        <article class="bg-brand-whitePure border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-brand-blue transition-all duration-300 group reveal">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1673217829299-e2f7db519607?auto=format&fit=crop&w=600&q=80&fm=webp" alt="San Miguel de Allende, Ruta del Bajío" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" width="600" height="400">
+            <span class="absolute top-4 left-4 text-[9px] tracking-widest bg-brand-navy text-white px-3 py-1 font-bold rounded">RUTA 01</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-[10px] bg-brand-lightBlue text-brand-blue font-bold px-2 py-1 rounded uppercase">4 días / 3 noches</span>
+              <span class="text-[10px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">≈ 640 km</span>
+            </div>
+            <h3 class="font-extrabold text-lg text-brand-navy mb-2">Bajío Pueblos Mágicos</h3>
+            <p class="text-brand-slate text-xs leading-relaxed mb-4">San Miguel de Allende, Guanajuato y Querétaro. Arte colonial, historia minera y gastronomía de autor.</p>
+            <div class="flex items-center justify-between border-t border-brand-lightBlue pt-4">
+              <span class="text-[9px] text-brand-slate font-bold">Presupuesto a medida · respuesta en 24 h</span>
+              <a href="#disenar" onclick="selectDestino('Bajío Pueblos Mágicos')" class="bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-blue px-3.5 py-2 rounded-lg text-[10px] font-bold tracking-wider uppercase transition-colors">Diseñar ruta</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Ruta 2: Valle de Guadalupe -->
+        <article class="bg-brand-whitePure border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-brand-blue transition-all duration-300 group reveal">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Vi%C3%B1edos_in_Baja_California.jpg/960px-Vi%C3%B1edos_in_Baja_California.jpg" alt="Viñedos del Valle de Guadalupe, Ensenada" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" width="600" height="400">
+            <span class="absolute top-4 left-4 text-[9px] tracking-widest bg-brand-navy text-white px-3 py-1 font-bold rounded">RUTA 02</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-[10px] bg-brand-lightBlue text-brand-blue font-bold px-2 py-1 rounded uppercase">3 días / 2 noches</span>
+              <span class="text-[10px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">≈ 180 km</span>
+            </div>
+            <h3 class="font-extrabold text-lg text-brand-navy mb-2">Valle de Guadalupe</h3>
+            <p class="text-brand-slate text-xs leading-relaxed mb-4">Ensenada y la Ruta del Vino: enotecas, cocina de campo y atardeceres entre viñedos.</p>
+            <div class="flex items-center justify-between border-t border-brand-lightBlue pt-4">
+              <span class="text-[9px] text-brand-slate font-bold">Presupuesto a medida · respuesta en 24 h</span>
+              <a href="#disenar" onclick="selectDestino('Valle de Guadalupe')" class="bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-blue px-3.5 py-2 rounded-lg text-[10px] font-bold tracking-wider uppercase transition-colors">Diseñar ruta</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Ruta 3: Yucatán -->
+        <article class="bg-brand-whitePure border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-brand-blue transition-all duration-300 group reveal">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=600&q=80&fm=webp" alt="Chichén Itzá, Yucatán" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" width="600" height="400">
+            <span class="absolute top-4 left-4 text-[9px] tracking-widest bg-brand-navy text-white px-3 py-1 font-bold rounded">RUTA 03</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-[10px] bg-brand-lightBlue text-brand-blue font-bold px-2 py-1 rounded uppercase">7 días / 6 noches</span>
+              <span class="text-[10px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">≈ 900 km</span>
+            </div>
+            <h3 class="font-extrabold text-lg text-brand-navy mb-2">Yucatán y Riviera Maya</h3>
+            <p class="text-brand-slate text-xs leading-relaxed mb-4">Mérida, Valladolid, Tulum y Bacalar. Cenotes, ciudades mayas y playas del Caribe.</p>
+            <div class="flex items-center justify-between border-t border-brand-lightBlue pt-4">
+              <span class="text-[9px] text-brand-slate font-bold">Presupuesto a medida · respuesta en 24 h</span>
+              <a href="#disenar" onclick="selectDestino('Yucatán y Riviera Maya')" class="bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-blue px-3.5 py-2 rounded-lg text-[10px] font-bold tracking-wider uppercase transition-colors">Diseñar ruta</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Ruta 4: Chiapas -->
+        <article class="bg-brand-whitePure border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-brand-blue transition-all duration-300 group reveal">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://plus.unsplash.com/premium_photo-1697730225889-8d7fccad86a2?fm=jpg&q=60&w=900&auto=format&fit=crop" alt="San Cristóbal de las Casas, Chiapas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" width="600" height="400">
+            <span class="absolute top-4 left-4 text-[9px] tracking-widest bg-brand-navy text-white px-3 py-1 font-bold rounded">RUTA 04</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-[10px] bg-brand-lightBlue text-brand-blue font-bold px-2 py-1 rounded uppercase">6 días / 5 noches</span>
+              <span class="text-[10px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">≈ 700 km</span>
+            </div>
+            <h3 class="font-extrabold text-lg text-brand-navy mb-2">Chiapas</h3>
+            <p class="text-brand-slate text-xs leading-relaxed mb-4">San Cristóbal de las Casas, Palenque y Lagos de Montebello. Selva, cultura maya y montaña.</p>
+            <div class="flex items-center justify-between border-t border-brand-lightBlue pt-4">
+              <span class="text-[9px] text-brand-slate font-bold">Presupuesto a medida · respuesta en 24 h</span>
+              <a href="#disenar" onclick="selectDestino('Chiapas')" class="bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-blue px-3.5 py-2 rounded-lg text-[10px] font-bold tracking-wider uppercase transition-colors">Diseñar ruta</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DESTINOS INTERNACIONALES ============ -->
+  <section id="internacionales" class="py-14 lg:py-20 bg-brand-lightBlue border-t border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 gap-6">
+        <div class="space-y-3">
+          <span class="text-[11px] tracking-[0.25em] text-brand-blue font-bold uppercase block">MÁS ALLÁ DE LA FRONTERA</span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy">Destinos Internacionales</h2>
+        </div>
+        <p class="text-brand-slate max-w-md text-sm leading-relaxed font-normal">
+          Viajes completos diseñados para ti: días, hoteles de autor, traslados y actividades coordinados.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <article class="bg-brand-whitePure border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-brand-blue transition-all duration-300 group reveal">
+          <div class="relative h-44 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=600&q=80&fm=webp" alt="Kioto, Japón" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" width="600" height="400">
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">8-10 días</span>
+            <h3 class="font-extrabold text-lg text-brand-navy mt-2 mb-2">Japón Imperial</h3>
+            <p class="text-brand-slate text-xs leading-relaxed mb-4">Tokio, Kioto y Nara. Ryokan de autor, tren bala y traslados privados.</p>
+            <a href="#disenar" onclick="selectDestino('Japón Imperial')" class="inline-block text-[10px] font-bold text-brand-blue hover:underline uppercase tracking-wider">Diseñar este viaje →</a>
+          </div>
+        </article>
+
+        <article class="bg-brand-whitePure border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-brand-blue transition-all duration-300 group reveal">
+          <div class="relative h-44 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=600&q=80&fm=webp" alt="Machu Picchu, Cusco" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" width="600" height="400">
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">7 días</span>
+            <h3 class="font-extrabold text-lg text-brand-navy mt-2 mb-2">Andes y Cusco</h3>
+            <p class="text-brand-slate text-xs leading-relaxed mb-4">Lodge del Valle Sagrado, guías locales y acceso preferente a Machu Picchu.</p>
+            <a href="#disenar" onclick="selectDestino('Andes y Cusco')" class="inline-block text-[10px] font-bold text-brand-blue hover:underline uppercase tracking-wider">Diseñar este viaje →</a>
+          </div>
+        </article>
+
+        <article class="bg-brand-whitePure border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-brand-blue transition-all duration-300 group reveal">
+          <div class="relative h-44 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=600&q=80&fm=webp" alt="Safari en Tanzania" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" width="600" height="400">
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">8-9 días</span>
+            <h3 class="font-extrabold text-lg text-brand-navy mt-2 mb-2">Tanzania y Zanzíbar</h3>
+            <p class="text-brand-slate text-xs leading-relaxed mb-4">Serengueti, cráter Ngorongoro y playas de Zanzíbar. Safaris privados con guía.</p>
+            <a href="#disenar" onclick="selectDestino('Tanzania y Zanzíbar')" class="inline-block text-[10px] font-bold text-brand-blue hover:underline uppercase tracking-wider">Diseñar este viaje →</a>
+          </div>
+        </article>
+
+        <article class="bg-brand-whitePure border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-brand-blue transition-all duration-300 group reveal">
+          <div class="relative h-44 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=600&q=80&fm=webp" alt="Costa Amalfitana, Positano" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" width="600" height="400">
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] bg-brand-lightBlue text-brand-slate font-bold px-2 py-1 rounded uppercase">6-7 días</span>
+            <h3 class="font-extrabold text-lg text-brand-navy mt-2 mb-2">Mediterráneo y Positano</h3>
+            <p class="text-brand-slate text-xs leading-relaxed mb-4">Villa con terraza al mar, traslados privados y barco a Capri.</p>
+            <a href="#disenar" onclick="selectDestino('Mediterráneo y Positano')" class="inline-block text-[10px] font-bold text-brand-blue hover:underline uppercase tracking-wider">Diseñar este viaje →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAQUETES DESTACADOS ============ -->
+  <section id="paquetes" class="py-14 lg:py-20 bg-brand-navy text-white relative overflow-hidden">
+    <div class="absolute -bottom-48 -left-48 w-96 h-96 bg-brand-blue/20 rounded-full blur-3xl opacity-50"></div>
+
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 relative z-10">
+
+      <div class="max-w-3xl mb-8 space-y-3">
+        <span class="text-[11px] tracking-[0.25em] text-brand-accent font-bold uppercase block">LISTOS PARA VIAJAR</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+          Paquetes <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-brand-blue">Seleccionados</span>
+        </h2>
+        <p class="text-brand-lightBlue/80 text-sm mt-3 max-w-xl font-light leading-relaxed">
+          Todos nuestros paquetes son personalizables: agregamos noches, paradas o traslados. Pregunta por el precio y te lo cotizamos sin compromiso.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Paquete 1: Bajío -->
+        <article class="bg-brand-navyDark/60 border border-brand-blue/25 rounded-2xl overflow-hidden flex flex-col reveal">
+          <div class="relative h-44 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1673217829299-e2f7db519607?auto=format&fit=crop&w=600&q=80&fm=webp" alt="Paquete Bajío, San Miguel de Allende" class="w-full h-full object-cover" loading="lazy" decoding="async" width="600" height="400">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-navyDark/80 to-transparent"></div>
+          </div>
+          <div class="p-6">
+            <span class="text-[10px] bg-brand-blue/30 text-brand-accent px-2.5 py-1 rounded font-bold uppercase tracking-wider">Bajío Pueblos Mágicos</span>
+            <h3 class="font-extrabold text-xl text-white mt-3 mb-1">3 noches · CDMX + San Miguel + Guanajuato</h3>
+            <p class="text-brand-lightBlue/70 text-xs mt-1">Pregunta por el precio, te lo cotizamos sin compromiso.</p>
+          </div>
+          <div class="px-6 pb-6 text-[11px] text-brand-lightBlue/80 space-y-4">
+            <div>
+              <h4 class="font-bold text-brand-accent uppercase tracking-wider text-[9px] mb-2">Incluye</h4>
+              <ul class="space-y-1.5">
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> 3 noches en hoteles con encanto</li>
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> Traslados coordinados</li>
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> Ruta día por día con km y tiempos</li>
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> Asistente 24/7 en viaje</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-bold text-brand-lightBlue/50 uppercase tracking-wider text-[9px] mb-2">No incluye</h4>
+              <ul class="space-y-1.5 text-brand-lightBlue/50">
+                <li class="flex gap-2"><span class="text-brand-lightBlue/50">✕</span> Vuelos (los gestionas tú)</li>
+                <li class="flex gap-2"><span class="text-brand-lightBlue/50">✕</span> Comidas y entradas</li>
+              </ul>
+            </div>
+          </div>
+          <div class="p-6 pt-0 mt-auto">
+            <a href="#disenar" onclick="selectPaquete('Paquete Bajío Pueblos Mágicos','Bajío Pueblos Mágicos')" class="block w-full text-center bg-brand-blue hover:bg-brand-accent hover:text-brand-navy text-white font-bold py-3.5 rounded-xl transition-all duration-300 tracking-wider uppercase text-xs">Preguntar precio</a>
+          </div>
+        </article>
+
+        <!-- Paquete 2: Yucatán -->
+        <article class="bg-brand-navyDark/60 border border-brand-blue/25 rounded-2xl overflow-hidden flex flex-col reveal">
+          <div class="relative h-44 overflow-hidden">
+            <img src="https://plus.unsplash.com/premium_photo-1697730027983-79d92bd81e33?fm=jpg&q=60&w=900&auto=format&fit=crop" alt="Paquete Yucatán, cenote de Valladolid" class="w-full h-full object-cover" loading="lazy" decoding="async" width="600" height="400">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-navyDark/80 to-transparent"></div>
+          </div>
+          <div class="p-6">
+            <span class="text-[10px] bg-brand-blue/30 text-brand-accent px-2.5 py-1 rounded font-bold uppercase tracking-wider">Yucatán Esencial</span>
+            <h3 class="font-extrabold text-xl text-white mt-3 mb-1">4 noches · Mérida + Valladolid</h3>
+            <p class="text-brand-lightBlue/70 text-xs mt-1">Pregunta por el precio, te lo cotizamos sin compromiso.</p>
+          </div>
+          <div class="px-6 pb-6 text-[11px] text-brand-lightBlue/80 space-y-4">
+            <div>
+              <h4 class="font-bold text-brand-accent uppercase tracking-wider text-[9px] mb-2">Incluye</h4>
+              <ul class="space-y-1.5">
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> 4 noches en hoteles seleccionados</li>
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> Tour de cenotes y sitios mayas</li>
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> Ruta con km y tiempos de manejo</li>
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> Asistente 24/7 en viaje</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-bold text-brand-lightBlue/50 uppercase tracking-wider text-[9px] mb-2">No incluye</h4>
+              <ul class="space-y-1.5 text-brand-lightBlue/50">
+                <li class="flex gap-2"><span class="text-brand-lightBlue/50">✕</span> Vuelos</li>
+                <li class="flex gap-2"><span class="text-brand-lightBlue/50">✕</span> Comidas y entradas</li>
+              </ul>
+            </div>
+          </div>
+          <div class="p-6 pt-0 mt-auto">
+            <a href="#disenar" onclick="selectPaquete('Paquete Yucatán Esencial','Yucatán y Riviera Maya')" class="block w-full text-center bg-brand-blue hover:bg-brand-accent hover:text-brand-navy text-white font-bold py-3.5 rounded-xl transition-all duration-300 tracking-wider uppercase text-xs">Preguntar precio</a>
+          </div>
+        </article>
+
+        <!-- Paquete 3: Valle -->
+        <article class="bg-brand-navyDark/60 border border-brand-blue/25 rounded-2xl overflow-hidden flex flex-col reveal">
+          <div class="relative h-44 overflow-hidden">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Vi%C3%B1edos_in_Baja_California.jpg/960px-Vi%C3%B1edos_in_Baja_California.jpg" alt="Paquete Valle de Guadalupe, viñedos" class="w-full h-full object-cover" loading="lazy" decoding="async" width="600" height="400">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-navyDark/80 to-transparent"></div>
+          </div>
+          <div class="p-6">
+            <span class="text-[10px] bg-brand-blue/30 text-brand-accent px-2.5 py-1 rounded font-bold uppercase tracking-wider">Valle de Guadalupe</span>
+            <h3 class="font-extrabold text-xl text-white mt-3 mb-1">2 noches · Ensenada + Ruta del Vino</h3>
+            <p class="text-brand-lightBlue/70 text-xs mt-1">Pregunta por el precio, te lo cotizamos sin compromiso.</p>
+          </div>
+          <div class="px-6 pb-6 text-[11px] text-brand-lightBlue/80 space-y-4">
+            <div>
+              <h4 class="font-bold text-brand-accent uppercase tracking-wider text-[9px] mb-2">Incluye</h4>
+              <ul class="space-y-1.5">
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> 2 noches en el Valle</li>
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> Ruta de enotecas seleccionadas</li>
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> Traslado privado con chofer</li>
+                <li class="flex gap-2"><span class="text-brand-accent">✓</span> Asistente 24/7 en viaje</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-bold text-brand-lightBlue/50 uppercase tracking-wider text-[9px] mb-2">No incluye</h4>
+              <ul class="space-y-1.5 text-brand-lightBlue/50">
+                <li class="flex gap-2"><span class="text-brand-lightBlue/50">✕</span> Vuelos</li>
+                <li class="flex gap-2"><span class="text-brand-lightBlue/50">✕</span> Catas y comidas</li>
+              </ul>
+            </div>
+          </div>
+          <div class="p-6 pt-0 mt-auto">
+            <a href="#disenar" onclick="selectPaquete('Paquete Valle de Guadalupe','Valle de Guadalupe')" class="block w-full text-center bg-brand-blue hover:bg-brand-accent hover:text-brand-navy text-white font-bold py-3.5 rounded-xl transition-all duration-300 tracking-wider uppercase text-xs">Preguntar precio</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MÉTODO ============ -->
+  <section id="metodo" class="py-14 lg:py-20 bg-brand-whitePure">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-[11px] tracking-[0.25em] text-brand-blue font-bold uppercase block mb-2">CÓMO TRABAJAMOS</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy">Nuestro método</h2>
+        <p class="text-sm text-brand-slate mt-4 leading-relaxed max-w-xl mx-auto font-normal">
+          Cinco pasos entre tu idea y un viaje impecable. Controlamos cada detalle para que solo disfrutes.
+        </p>
+        <div class="w-12 h-1 bg-brand-blue mx-auto mt-6 rounded"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div class="bg-brand-lightBlue p-5 rounded-2xl border border-slate-100 shadow-sm relative group hover:border-brand-blue hover:bg-brand-whitePure transition-all duration-300 reveal">
+          <div class="w-11 h-11 rounded-full bg-brand-blue text-white flex items-center justify-center font-bold text-base mb-5 group-hover:scale-110 transition-transform">1</div>
+          <h3 class="font-extrabold text-base text-brand-navy mb-2">Entrevista</h3>
+          <p class="text-brand-slate text-xs leading-relaxed font-normal">Platicamos de tus gustos, ritmo, presupuesto y qué quieres vivir en el destino.</p>
+        </div>
+        <div class="bg-brand-lightBlue p-5 rounded-2xl border border-slate-100 shadow-sm relative group hover:border-brand-blue hover:bg-brand-whitePure transition-all duration-300 reveal">
+          <div class="w-11 h-11 rounded-full bg-brand-blue text-white flex items-center justify-center font-bold text-base mb-5 group-hover:scale-110 transition-transform">2</div>
+          <h3 class="font-extrabold text-base text-brand-navy mb-2">Diseño de ruta</h3>
+          <p class="text-brand-slate text-xs leading-relaxed font-normal">Construimos la ruta día por día con paradas, km, tiempos de manejo, hoteles y actividades.</p>
+        </div>
+        <div class="bg-brand-lightBlue p-5 rounded-2xl border border-slate-100 shadow-sm relative group hover:border-brand-blue hover:bg-brand-whitePure transition-all duration-300 reveal">
+          <div class="w-11 h-11 rounded-full bg-brand-blue text-white flex items-center justify-center font-bold text-base mb-5 group-hover:scale-110 transition-transform">3</div>
+          <h3 class="font-extrabold text-base text-brand-navy mb-2">Propuesta</h3>
+          <p class="text-brand-slate text-xs leading-relaxed font-normal">Te presentamos la propuesta con precios claros en MXN. Ajustamos hasta que te enamore.</p>
+        </div>
+        <div class="bg-brand-lightBlue p-5 rounded-2xl border border-slate-100 shadow-sm relative group hover:border-brand-blue hover:bg-brand-whitePure transition-all duration-300 reveal">
+          <div class="w-11 h-11 rounded-full bg-brand-blue text-white flex items-center justify-center font-bold text-base mb-5 group-hover:scale-110 transition-transform">4</div>
+          <h3 class="font-extrabold text-base text-brand-navy mb-2">Reservas</h3>
+          <p class="text-brand-slate text-xs leading-relaxed font-normal">Reservamos hoteles verificados y coordinamos traslados con tarifas de mayorista.</p>
+        </div>
+        <div class="bg-brand-lightBlue p-5 rounded-2xl border border-slate-100 shadow-sm relative group hover:border-brand-blue hover:bg-brand-whitePure transition-all duration-300 reveal">
+          <div class="w-11 h-11 rounded-full bg-brand-blue text-white flex items-center justify-center font-bold text-base mb-5 group-hover:scale-110 transition-transform">5</div>
+          <h3 class="font-extrabold text-base text-brand-navy mb-2">Acompañamiento</h3>
+          <p class="text-brand-slate text-xs leading-relaxed font-normal">Asistente 24/7 durante el viaje: reacomodamos paradas o imprevistos al instante.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ CONFIANZA ============ -->
+  <section id="confianza" class="py-14 lg:py-20 bg-brand-lightBlue">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+      <div class="text-center max-w-3xl mx-auto mb-8">
+        <span class="text-[11px] tracking-[0.25em] text-brand-blue font-bold uppercase block mb-2">CONFIANZA</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy">Cómo protegemos tu viaje</h2>
+        <p class="text-sm text-brand-slate mt-4 leading-relaxed max-w-xl mx-auto font-normal">
+          Transparencia en precios, respuesta rápida y acompañamiento real. Sin letra pequeña.
+        </p>
+        <div class="w-12 h-1 bg-brand-blue mx-auto mt-6 rounded"></div>
+      </div>
+
+      <!-- [RNT: PENDIENTE] Número de Registro Nacional de Turismo. Visible solo para el equipo: sustituir en dist/ cuando exista. -->
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-brand-whitePure border border-slate-200 rounded-2xl p-5 shadow-sm hover:border-brand-blue transition-all duration-300 reveal">
+          <div class="w-11 h-11 rounded-xl bg-brand-blue/10 text-brand-blue flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <h3 class="font-extrabold text-base text-brand-navy mb-2">Respuesta en 24 h</h3>
+          <p class="text-brand-slate text-xs leading-relaxed font-normal">Propuesta inicial en menos de 24 horas hábiles, sin compromiso.</p>
+        </div>
+        <div class="bg-brand-whitePure border border-slate-200 rounded-2xl p-5 shadow-sm hover:border-brand-blue transition-all duration-300 reveal">
+          <div class="w-11 h-11 rounded-xl bg-brand-blue/10 text-brand-blue flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+          </div>
+          <h3 class="font-extrabold text-base text-brand-navy mb-2">Pagos seguros</h3>
+          <p class="text-brand-slate text-xs leading-relaxed font-normal">Métodos de pago seguros en México. Detallamos las opciones en tu propuesta.</p>
+        </div>
+        <div class="bg-brand-whitePure border border-slate-200 rounded-2xl p-5 shadow-sm hover:border-brand-blue transition-all duration-300 reveal">
+          <div class="w-11 h-11 rounded-xl bg-brand-blue/10 text-brand-blue flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
+          </div>
+          <h3 class="font-extrabold text-base text-brand-navy mb-2">Asistente 24/7</h3>
+          <p class="text-brand-slate text-xs leading-relaxed font-normal">Durante el viaje, un humano real resuelve imprevistos al instante por WhatsApp.</p>
+        </div>
+        <div class="bg-brand-whitePure border border-slate-200 rounded-2xl p-5 shadow-sm hover:border-brand-blue transition-all duration-300 reveal">
+          <div class="w-11 h-11 rounded-xl bg-brand-blue/10 text-brand-blue flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.6-2.6A9 9 0 1112 3a9 9 0 016.6 2.4z"></path></svg>
+          </div>
+          <h3 class="font-extrabold text-base text-brand-navy mb-2">Hoteles verificados</h3>
+          <p class="text-brand-slate text-xs leading-relaxed font-normal">Selección y reserva con tarifas de mayorista en establecimientos que conocemos y verificamos.</p>
+        </div>
+      </div>
+
+      <!-- TESTIMONIOS: SECCIÓN OCULTA. Activar cuando existan reseñas reales de clientes.
+           Sustituir el contenido de muestra por reseñas verificadas y quitar "hidden".
+           Para agregar reseñas de Google: incrustar el widget de Google Reviews aquí. -->
+      <div id="testimonios" class="hidden mt-16">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-[11px] tracking-[0.25em] text-brand-blue font-bold uppercase block mb-2">LO QUE DICEN</span>
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-brand-navy">Reseñas de viajeros</h3>
+          <p class="text-sm text-brand-slate mt-3 font-normal">[REVISIONES: PENDIENTE] Espacio para reseñas reales cuando existan.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-brand-whitePure border border-slate-200 rounded-2xl p-5 min-h-[180px]"></div>
+          <div class="bg-brand-whitePure border border-slate-200 rounded-2xl p-5 min-h-[180px]"></div>
+          <div class="bg-brand-whitePure border border-slate-200 rounded-2xl p-5 min-h-[180px]"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ CUADERNO DE VIAJE ============ -->
+  <section id="cuaderno" class="py-14 lg:py-20 bg-brand-whitePure border-b border-brand-lightBlue">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
+        <div class="space-y-3">
+          <span class="text-[11px] tracking-[0.25em] text-brand-blue font-bold uppercase block">BLOG DE VIAJE</span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy">Cuaderno de Viaje Sivantur</h2>
+        </div>
+        <p class="text-brand-slate max-w-sm text-sm leading-relaxed font-normal">
+          Aprende a planear rutas por México y a elegir estancias con criterio de controlador.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <details class="group bg-brand-whitePure border border-slate-200 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 open:border-brand-blue">
+          <summary class="cursor-pointer list-none">
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1729816081222-a1a521adac61?auto=format&fit=crop&w=600&q=80&fm=webp" alt="Coche recorriendo una carretera desértica en road trip" class="w-full h-full object-cover transition-transform duration-500 group-open:scale-105" loading="lazy" decoding="async" width="600" height="400">
+              <span class="absolute bottom-4 left-4 bg-brand-blue text-white text-[9px] tracking-wider font-extrabold px-3 py-1 rounded uppercase">Rutas</span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-extrabold text-lg text-brand-navy mb-2 leading-snug">Cómo planear un road trip por México sin estresarte</h3>
+              <p class="text-brand-slate text-xs leading-relaxed font-normal line-clamp-3">Kilómetros, tiempos de manejo y paradas: la fórmula para que el camino sea parte del viaje y no un pendiente.</p>
+              <span class="inline-flex items-center gap-1 text-[10px] text-brand-blue font-bold mt-4 group-open:hidden">Leer artículo ↓</span>
+            </div>
+          </summary>
+          <div class="px-6 pb-6 text-xs text-brand-slate leading-relaxed space-y-3">
+            <p>Un road trip bien diseñado se mide en paradas, no en kilómetros. Dividimos cada etapa en tramos de máximo <strong>3 horas de manejo</strong> y dejamos al menos una parada memorable por tramo.</p>
+            <p>Calculamos tiempos reales considerando curvas, topografía y clima, no la distancia a velocidad de Google.</p>
+            <p>Regla de autor: <strong>un día libre de auto por cada 3 de ruta</strong>. El descanso también es parte del itinerario.</p>
+          </div>
+        </details>
+
+        <details class="group bg-brand-whitePure border border-slate-200 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 open:border-brand-blue">
+          <summary class="cursor-pointer list-none">
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1775264049150-d3a656914acf?auto=format&fit=crop&w=600&q=80&fm=webp" alt="Calle colonial colorida de San Miguel de Allende, México" class="w-full h-full object-cover transition-transform duration-500 group-open:scale-105" loading="lazy" decoding="async" width="600" height="400">
+              <span class="absolute bottom-4 left-4 bg-brand-blue text-white text-[9px] tracking-wider font-extrabold px-3 py-1 rounded uppercase">Pueblos Mágicos</span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-extrabold text-lg text-brand-navy mb-2 leading-snug">Pueblos Mágicos: cuáles valen la pena y en qué temporada</h3>
+              <p class="text-brand-slate text-xs leading-relaxed font-normal line-clamp-3">No todos son iguales. Te contamos cómo seleccionamos los que realmente entregan experiencia.</p>
+              <span class="inline-flex items-center gap-1 text-[10px] text-brand-blue font-bold mt-4 group-open:hidden">Leer artículo ↓</span>
+            </div>
+          </summary>
+          <div class="px-6 pb-6 text-xs text-brand-slate leading-relaxed space-y-3">
+            <p>Elegimos Pueblos Mágicos por <strong>experiencia real, no por el distintivo</strong>: vida local, gastronomía auténtica y algo que valga el viaje (miradores, talleres, tradiciones vivas).</p>
+            <p>La temporada lo cambia todo. San Miguel brilla en semana previa a festividades; el Valle de Guadalupe en vendimia (agosto–octubre).</p>
+            <p>Nuestro consejo: <strong>combina un Pueblo Mágico con una ciudad Patrimonio Mundial</strong> cercana para balancear experiencias.</p>
+          </div>
+        </details>
+
+        <details class="group bg-brand-whitePure border border-slate-200 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 open:border-brand-blue">
+          <summary class="cursor-pointer list-none">
+            <div class="relative h-52 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1546838849-6eb6269ae2db?auto=format&fit=crop&w=600&q=80&fm=webp" alt="Cenote con agua turquesa en Yucatán, México" class="w-full h-full object-cover transition-transform duration-500 group-open:scale-105" loading="lazy" decoding="async" width="600" height="400">
+              <span class="absolute bottom-4 left-4 bg-brand-blue text-white text-[9px] tracking-wider font-extrabold px-3 py-1 rounded uppercase">Ecoturismo</span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-extrabold text-lg text-brand-navy mb-2 leading-snug">Viajar por México sin dejar huella negativa</h3>
+              <p class="text-brand-slate text-xs leading-relaxed font-normal line-clamp-3">Comunidades locales, lodges sostenibles y traslados responsables: lujo que deja algo bueno.</p>
+              <span class="inline-flex items-center gap-1 text-[10px] text-brand-blue font-bold mt-4 group-open:hidden">Leer artículo ↓</span>
+            </div>
+          </summary>
+          <div class="px-6 pb-6 text-xs text-brand-slate leading-relaxed space-y-3">
+            <p>Preferimos lodges y posadas que reinvierten en conservación y emplean guías locales certificados.</p>
+            <p>Recomendamos traslados compartidos o vehículos eficientes y rutas que evitan congestionar sitios frágiles.</p>
+            <p>Cada viaje bien diseñado también apoya a las comunidades que lo hacen posible. Viajar bien es viajar responsable.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="py-14 lg:py-20 bg-brand-lightBlue">
+    <div class="max-w-3xl mx-auto px-6 sm:px-8">
+
+      <div class="text-center mb-8">
+        <span class="text-[11px] tracking-[0.25em] text-brand-blue font-bold uppercase block mb-2">PREGUNTAS FRECUENTES</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy">¿Tienes dudas?</h2>
+        <div class="w-12 h-1 bg-brand-blue mx-auto mt-6 rounded"></div>
+      </div>
+
+      <div class="space-y-4">
+
+        <details class="group bg-brand-whitePure border border-slate-200 rounded-xl overflow-hidden open:border-brand-blue transition-all duration-300">
+          <summary class="cursor-pointer list-none p-5 flex items-center justify-between gap-4">
+            <h3 class="font-bold text-sm text-brand-navy">¿Qué incluye un viaje a medida?</h3>
+            <svg class="w-5 h-5 text-brand-blue shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          <div class="px-5 pb-5 text-xs text-brand-slate leading-relaxed">La ruta día por día, las paradas, los kilómetros y tiempos de manejo estimados, la selección de hoteles, los traslados y las actividades. Tú nos dices qué quieres vivir y nosotros diseñamos cada detalle.</div>
+        </details>
+
+        <details class="group bg-brand-whitePure border border-slate-200 rounded-xl overflow-hidden open:border-brand-blue transition-all duration-300">
+          <summary class="cursor-pointer list-none p-5 flex items-center justify-between gap-4">
+            <h3 class="font-bold text-sm text-brand-navy">¿Venden vuelos?</h3>
+            <svg class="w-5 h-5 text-brand-blue shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          <div class="px-5 pb-5 text-xs text-brand-slate leading-relaxed">No vendemos vuelos sueltos. Nos encargamos de todo lo que pasa en tierra: rutas, hoteles, paradas, traslados y actividades. Tu vuelo lo gestionas con la aerolínea o agencia de tu preferencia.</div>
+        </details>
+
+        <details class="group bg-brand-whitePure border border-slate-200 rounded-xl overflow-hidden open:border-brand-blue transition-all duration-300">
+          <summary class="cursor-pointer list-none p-5 flex items-center justify-between gap-4">
+            <h3 class="font-bold text-sm text-brand-navy">¿Cuánto cuesta el diseño?</h3>
+            <svg class="w-5 h-5 text-brand-blue shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          <div class="px-5 pb-5 text-xs text-brand-slate leading-relaxed">El costo depende de la complejidad del viaje. Lo cotizamos en pesos mexicanos antes de empezar y siempre lo mostramos como "desde", sujeto a disponibilidad. Contáctanos para una propuesta sin compromiso.</div>
+        </details>
+
+        <details class="group bg-brand-whitePure border border-slate-200 rounded-xl overflow-hidden open:border-brand-blue transition-all duration-300">
+          <summary class="cursor-pointer list-none p-5 flex items-center justify-between gap-4">
+            <h3 class="font-bold text-sm text-brand-navy">¿Cómo pago?</h3>
+            <svg class="w-5 h-5 text-brand-blue shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          <div class="px-5 pb-5 text-xs text-brand-slate leading-relaxed">Trabajamos con métodos de pago seguros en México. Te detallamos las opciones (transferencia, depósito o tarjeta) en tu propuesta formal antes de confirmar cualquier reserva.</div>
+        </details>
+
+        <details class="group bg-brand-whitePure border border-slate-200 rounded-xl overflow-hidden open:border-brand-blue transition-all duration-300">
+          <summary class="cursor-pointer list-none p-5 flex items-center justify-between gap-4">
+            <h3 class="font-bold text-sm text-brand-navy">¿Qué pasa si algo falla durante mi viaje?</h3>
+            <svg class="w-5 h-5 text-brand-blue shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+          </summary>
+          <div class="px-5 pb-5 text-xs text-brand-slate leading-relaxed">Durante tu viaje tienes un asistente disponible 24/7 que reacomoda traslados, ajusta paradas o resuelve imprevistos al instante para que no pierdas tiempo ni tranquilidad.</div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section id="contacto" class="py-14 lg:py-20 bg-brand-whitePure">
+    <div class="max-w-4xl mx-auto px-6 sm:px-8">
+
+      <div class="bg-brand-whitePure rounded-2xl p-8 sm:p-12 border border-slate-200 shadow-xl relative overflow-hidden">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-[11px] tracking-[0.25em] text-brand-blue font-bold uppercase block mb-2.5">PLANIFICA TU VIAJE</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy">¿Prefieres hablar directo?</h2>
+          <p class="text-xs text-brand-slate font-normal leading-relaxed mt-2.5">
+            Escríbenos y un asesor te contactará en menos de <strong>24 horas hábiles</strong>. También puedes usar el botón de WhatsApp flotante.
+          </p>
+        </div>
+
+        <form id="contactForm" class="space-y-5" novalidate>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div>
+              <label for="c-nombre" class="block text-[10px] font-bold uppercase tracking-wider mb-1.5 text-brand-navy">Nombre *</label>
+              <input type="text" id="c-nombre" required class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-4 py-3 text-brand-navy placeholder-slate-400 focus:border-brand-blue text-xs font-semibold" placeholder="Ej. Ignacio Fernández">
+            </div>
+            <div>
+              <label for="c-email" class="block text-[10px] font-bold uppercase tracking-wider mb-1.5 text-brand-navy">Correo *</label>
+              <input type="email" id="c-email" required class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-4 py-3 text-brand-navy placeholder-slate-400 focus:border-brand-blue text-xs font-semibold" placeholder="ignacio@correo.com">
+            </div>
+          </div>
+          <div>
+            <label for="c-msg" class="block text-[10px] font-bold uppercase tracking-wider mb-1.5 text-brand-navy">Cuéntanos tu visión de viaje</label>
+            <textarea id="c-msg" rows="4" class="w-full bg-brand-lightBlue border border-slate-200 rounded-lg px-4 py-3 text-brand-navy placeholder-slate-400 focus:border-brand-blue text-xs font-semibold" placeholder="Destino, fechas aproximadas, estilo de viaje, movilidad…"></textarea>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <button type="submit" class="w-full sm:flex-1 bg-brand-blue hover:bg-brand-navy text-white font-bold py-4 px-8 rounded-lg transition-all duration-300 shadow-md shadow-brand-blue/20 hover:shadow-brand-navy/35 tracking-widest uppercase text-xs">
+              Enviar Consulta
+            </button>
+            <button type="button" onclick="sendWhatsAppContact()" class="w-full sm:w-auto bg-brand-lightBlue hover:bg-slate-200 border border-slate-300 text-brand-navy font-bold py-4 px-8 rounded-lg transition-all duration-300 flex items-center justify-center gap-2 tracking-widest uppercase text-xs">
+              <span>WhatsApp Directo</span>
+            </button>
+          </div>
+
+          <p class="text-[10px] text-brand-slate text-center mt-4 font-semibold tracking-wide">
+            🔒 Tus datos están seguros bajo nuestro Aviso de Privacidad. Nunca compartimos información.
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-brand-navy text-white pt-20 pb-28 md:pb-10 border-t border-brand-navyDark">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-16 border-b border-slate-800">
+
+        <div class="space-y-6">
+          <a href="#" class="inline-block" aria-label="Sivantur, inicio">
+            <img src="assets/logo-blanco.png" alt="Sivantur · Controlador de Viajes" class="h-9 w-auto" width="401" height="171">
+          </a>
+          <p class="text-brand-lightBlue/70 text-xs leading-relaxed font-light">
+            Controlador de viajes en México. Diseñamos viajes a medida por México y el mundo: rutas, hoteles, paradas, kilómetros, tiempos de manejo y traslados.
+          </p>
+          <div class="flex gap-4 pt-2">
+            <a href="https://www.facebook.com/profile.php?id=61594713632629" target="_blank" rel="noopener noreferrer" class="text-[10px] tracking-widest hover:text-brand-accent transition-colors font-bold" aria-label="Facebook de Sivantur">FACEBOOK</a>
+            <span class="text-slate-700">•</span>
+            <a href="https://www.instagram.com/sivan.tur" target="_blank" rel="noopener noreferrer" class="text-[10px] tracking-widest hover:text-brand-accent transition-colors font-bold" aria-label="Instagram de Sivantur">INSTAGRAM</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-xs uppercase tracking-widest text-brand-accent mb-6">Exploración</h3>
+          <ul class="space-y-3 text-xs text-brand-lightBlue/70 font-normal">
+            <li><a href="#amedida" class="hover:text-white transition-colors">Viajes a Medida</a></li>
+            <li><a href="#rutas-mexico" class="hover:text-white transition-colors">Rutas por México</a></li>
+            <li><a href="#internacionales" class="hover:text-white transition-colors">Internacionales</a></li>
+            <li><a href="#paquetes" class="hover:text-white transition-colors">Paquetes Seleccionados</a></li>
+            <li><a href="#metodo" class="hover:text-white transition-colors">Método</a></li>
+            <li><a href="#cuaderno" class="hover:text-white transition-colors">Cuaderno de Viaje</a></li>
+            <li><a href="#faq" class="hover:text-white transition-colors">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-xs uppercase tracking-widest text-brand-accent mb-6">Rutas por México</h3>
+          <ul class="space-y-3 text-xs text-brand-lightBlue/70 font-normal">
+            <li><span class="text-brand-blue">✈</span> Bajío Pueblos Mágicos</li>
+            <li><span class="text-brand-blue">✈</span> Valle de Guadalupe</li>
+            <li><span class="text-brand-blue">✈</span> Yucatán y Riviera Maya</li>
+            <li><span class="text-brand-blue">✈</span> Chiapas</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-xs uppercase tracking-widest text-brand-accent mb-6">Contacto Directo</h3>
+          <ul class="space-y-3.5 text-xs text-brand-lightBlue/70 font-normal">
+            <li class="flex items-center gap-2"><span>📞</span> +52 (33) 3441-4425</li>
+            <li class="flex items-center gap-2"><span>📧</span> reservaciones@sivantur.com</li>
+            <li class="flex items-center gap-2"><span>💬</span> WhatsApp: +52 33 3441 4425</li>
+            <li class="flex items-center gap-2 text-brand-lightBlue leading-snug"><span class="shrink-0">📍</span><span class="break-words">Ávila Camacho 222-A, Tecalitlán, Jalisco, CP 49900</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-[10px] text-brand-lightBlue/40 tracking-wider">
+        <p>&copy; <span id="currentYear">2026</span> Sivantur S.A. Todos los derechos reservados.</p>
+        <div class="flex gap-6 mt-4 sm:mt-0 font-bold">
+          <a href="aviso-privacidad.html" class="hover:text-white transition-colors">Aviso de Privacidad</a>
+          <span>•</span>
+          <a href="terminos.html" class="hover:text-white transition-colors">Términos y Condiciones</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ============ BOTONES FLOTANTES ============ -->
+  <a id="waFloat" href="https://wa.me/523334414425?text=Hola%20Sivantur!%20Me%20gustar%C3%ADa%20dise%C3%B1ar%20un%20viaje%20a%20medida."
+     target="_blank" rel="noopener noreferrer"
+     class="fixed right-6 z-50 bg-brand-blue hover:bg-brand-navy text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all duration-300 hidden md:flex items-center justify-center ping-soft floating-bottom"
+     title="Conversar con un asesor Sivantur">
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.004 2C6.51 2 2.014 6.5 2.014 12c0 2.14.675 4.12 1.83 5.75L2 22l4.47-1.74A9.97 9.97 0 0012.004 22c5.49 0 9.98-4.5 9.98-10S17.494 2 12.004 2zm5.79 14.12c-.25.7-.1.12-1.37 1.34-1 .96-1.53.97-2.6.5-1.12-.49-4.22-2.13-5.75-4.8-.84-1.46-1.1-2.14-.95-2.73.13-.53.44-.82.68-1.07.24-.25.32-.3.47-.43.15-.12.23-.19.33-.3.1-.1.17-.23.1-.4-.06-.17-.6-1.47-.83-2.03-.22-.55-.44-.47-.6-.48-.16-.01-.35-.01-.54-.01-.19 0-.5.07-.76.35-.26.28-1 1.01-1 2.47s1.04 2.87 1.18 3.07c.14.2 2.05 3.12 4.97 4.38.7.3 1.23.48 1.66.62.7.22 1.33.19 1.84.11.56-.08 1.74-.71 1.99-1.4.25-.7.25-1.29.17-1.41-.08-.12-.29-.19-.62-.35z"></path>
+    </svg>
+  </a>
+
+  <button id="chatToggle" class="fixed left-6 z-50 bg-brand-navy hover:bg-brand-blue text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all duration-300 flex items-center justify-center floating-bottom" aria-label="Abrir asistente de preguntas frecuentes" aria-expanded="false" aria-controls="chatPanel">
+    <svg id="chatIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
+    <svg id="chatCloseIcon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+  </button>
+
+  <!-- ============ PANEL ASISTENTE ============ -->
+  <div id="chatPanel" class="fixed left-6 z-50 w-[calc(100vw-3rem)] max-w-sm hidden floating-panel">
+    <div class="bg-brand-whitePure rounded-2xl shadow-2xl border border-brand-lightBlue overflow-hidden flex flex-col max-h-[70vh]">
+      <div class="bg-brand-navy text-white px-5 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <img src="assets/monogram.png" alt="Sivantur" class="w-9 h-9 rounded-full">
+          <div>
+            <h3 class="font-bold text-sm leading-none">Asistente Sivantur</h3>
+            <p class="text-[9px] text-brand-accent mt-1 flex items-center gap-1"><span class="w-1.5 h-1.5 bg-emerald-400 rounded-full pulse-dot"></span> En línea · responde al instante</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="chatMessages" class="chat-scroll flex-1 overflow-y-auto p-5 space-y-3 bg-brand-grayLight" role="log" aria-live="polite">
+        <div class="chat-bubble-in bg-brand-lightBlue border border-slate-200 text-brand-navy text-xs rounded-2xl rounded-tl-sm p-3.5 max-w-[85%]">
+          ¡Hola! 👋 Soy el asistente digital de Sivantur. ¿En qué te ayudo? Elige una opción o pregunta lo que quieras.
+        </div>
+      </div>
+
+      <div class="p-4 bg-brand-whitePure border-t border-brand-lightBlue space-y-2">
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-faq="amedida" class="text-[10px] bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-navy font-bold px-3 py-2 rounded-full border border-slate-200 transition-colors">¿Qué incluye un viaje a medida?</button>
+          <button type="button" data-faq="vuelos" class="text-[10px] bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-navy font-bold px-3 py-2 rounded-full border border-slate-200 transition-colors">¿Venden vuelos?</button>
+          <button type="button" data-faq="costo" class="text-[10px] bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-navy font-bold px-3 py-2 rounded-full border border-slate-200 transition-colors">¿Cuánto cuesta el diseño?</button>
+          <button type="button" data-faq="pago" class="text-[10px] bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-navy font-bold px-3 py-2 rounded-full border border-slate-200 transition-colors">¿Cómo pago?</button>
+          <button type="button" data-faq="falla" class="text-[10px] bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-navy font-bold px-3 py-2 rounded-full border border-slate-200 transition-colors">¿Qué pasa si algo falla?</button>
+        </div>
+        <a href="https://wa.me/523334414425?text=Hola%20Sivantur!%20Necesito%20asesor%C3%ADa%20para%20dise%C3%B1ar%20un%20viaje%20a%20medida."
+           target="_blank" rel="noopener noreferrer"
+           class="block w-full text-center bg-brand-blue hover:bg-brand-navy text-white font-bold py-3 rounded-lg text-[10px] uppercase tracking-wider transition-all">
+          Hablar con un humano por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ STICKY CTA MÓVIL ============ -->
+  <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-brand-whitePure/95 backdrop-blur-md border-t border-brand-lightBlue px-4 pt-3 flex gap-3" style="padding-bottom: calc(0.75rem + env(safe-area-inset-bottom));">
+    <a href="#disenar" class="flex-1 bg-brand-blue hover:bg-brand-navy text-white font-bold py-3.5 rounded-xl flex items-center justify-center gap-2 tracking-wider uppercase text-xs transition-all shadow-md shadow-brand-blue/20">
+      Diseñar mi viaje
+    </a>
+    <a href="https://wa.me/523334414425?text=Hola%20Sivantur!%20Me%20gustar%C3%ADa%20dise%C3%B1ar%20un%20viaje%20a%20medida."
+       target="_blank" rel="noopener noreferrer"
+       class="flex-1 bg-brand-navy hover:bg-brand-blue text-white font-bold py-3.5 rounded-xl flex items-center justify-center gap-2 tracking-wider uppercase text-xs transition-all">
+      <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.004 2C6.51 2 2.014 6.5 2.014 12c0 2.14.675 4.12 1.83 5.75L2 22l4.47-1.74A9.97 9.97 0 0012.004 22c5.49 0 9.98-4.5 9.98-10S17.494 2 12.004 2zm5.79 14.12c-.25.7-.1.12-1.37 1.34-1 .96-1.53.97-2.6.5-1.12-.49-4.22-2.13-5.75-4.8-.84-1.46-1.1-2.14-.95-2.73.13-.53.44-.82.68-1.07.24-.25.32-.3.47-.43.15-.12.23-.19.33-.3.1-.1.17-.23.1-.4-.06-.17-.6-1.47-.83-2.03-.22-.55-.44-.47-.6-.48-.16-.01-.35-.01-.54-.01-.19 0-.5.07-.76.35-.26.28-1 1.01-1 2.47s1.04 2.87 1.18 3.07c.14.2 2.05 3.12 4.97 4.38.7.3 1.23.48 1.66.62.7.22 1.33.19 1.84.11.56-.08 1.74-.71 1.99-1.4.25-.7.25-1.29.17-1.41-.08-.12-.29-.19-.62-.35z"></path>
+      </svg>
+      WhatsApp
+    </a>
+  </div>
+
+  <!-- ============ MODAL: CONFIRMACIÓN ============ -->
+  <div id="successModal" class="fixed inset-0 bg-brand-navy/80 backdrop-blur-md z-50 flex items-center justify-center p-4 hidden" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+    <div class="bg-brand-whitePure rounded-2xl p-8 sm:p-12 max-w-lg w-full text-center shadow-2xl border border-brand-lightBlue relative">
+      <div class="w-14 h-14 bg-brand-blue/10 text-brand-blue text-2xl flex items-center justify-center rounded-full mx-auto mb-6">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+      </div>
+      <h3 id="successTitle" class="font-bold text-2xl text-brand-navy mb-3">Solicitud Registrada</h3>
+      <p id="successModalMessage" class="text-brand-slate text-xs leading-relaxed mb-6 font-normal">
+        Un asesor Sivantur te contactará en menos de 24 horas hábiles.
+      </p>
+      <button onclick="closeSuccessModal()" class="w-full bg-brand-lightBlue hover:bg-slate-200 text-brand-navy font-bold py-3.5 rounded-lg transition-all duration-300 tracking-wider text-xs uppercase">
+        Cerrar
+      </button>
+    </div>
+  </div>
+
+  <!-- ============ MODAL: PASE DE RUTA ============ -->
+  <div id="paseModal" class="fixed inset-0 bg-brand-navy/80 backdrop-blur-md z-50 flex items-start sm:items-center justify-center overflow-y-auto p-4 hidden" role="dialog" aria-modal="true" aria-labelledby="paseTitle">
+    <div class="w-full max-w-xl" id="paseRutaPrintable">
+      <div class="no-print text-center mb-4">
+        <h3 id="paseTitle" class="font-bold text-xl text-white">Tu Pase de Ruta</h3>
+        <p class="text-[10px] text-brand-lightBlue/70 mt-1">Imprímelo o guárdalo como PDF para compartirlo con tu familia.</p>
+      </div>
+
+      <div class="bg-brand-whitePure rounded-2xl overflow-hidden shadow-2xl border border-brand-lightBlue relative">
+        <div class="bg-brand-navy text-white px-6 py-4 flex items-center justify-between pase-bar">
+          <span class="flex items-center gap-3">
+            <img src="assets/logo-blanco.png" alt="Sivantur" class="h-5 w-auto" width="401" height="171">
+            <span class="font-black tracking-[0.2em] text-xs hidden sm:inline">PASE DE RUTA</span>
+          </span>
+          <span class="text-[10px] bg-brand-blue px-3 py-1 rounded font-bold tracking-widest" id="paseCode">SV-0000</span>
+        </div>
+
+        <div class="p-6 sm:p-8">
+          <div class="flex items-center justify-between gap-3 mb-6">
+            <div class="min-w-0">
+              <span class="text-[9px] text-brand-slate uppercase font-bold block">Viajero</span>
+              <span id="paseNombre" class="font-extrabold text-xl text-brand-navy break-words">—</span>
+            </div>
+            <div class="text-right shrink-0">
+              <span class="text-[9px] text-brand-slate uppercase font-bold block">Tipo</span>
+              <span id="paseTipo" class="font-bold text-xs text-brand-blue">A medida</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3 mb-6">
+            <div class="min-w-0">
+              <span id="paseDestino" class="font-extrabold text-2xl sm:text-3xl text-brand-navy leading-none break-words">—</span>
+              <span class="text-[8px] text-brand-slate uppercase font-medium block mt-1">Destino</span>
+            </div>
+            <div class="flex-1 min-w-[2rem] relative border-t-2 border-dashed border-brand-blue">
+              <svg class="absolute -top-2.5 left-1/2 -translate-x-1/2 w-4 h-4 text-brand-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18l-2 5H5l-2-5z"></path></svg>
+            </div>
+            <div class="text-right shrink-0">
+              <span id="paseDuracion" class="font-extrabold text-xl sm:text-2xl text-brand-navy leading-none">—</span>
+              <span class="text-[8px] text-brand-slate uppercase font-medium block mt-1">Duración</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+            <div class="bg-brand-lightBlue rounded-lg p-3">
+              <span class="text-[8px] text-brand-slate uppercase font-bold block">Viajeros</span>
+              <span id="pasePax" class="text-[11px] text-brand-navy font-bold block mt-0.5">—</span>
+            </div>
+            <div class="bg-brand-lightBlue rounded-lg p-3">
+              <span class="text-[8px] text-brand-slate uppercase font-bold block">Fechas</span>
+              <span id="paseFechas" class="text-[11px] text-brand-navy font-bold block mt-0.5">—</span>
+            </div>
+            <div class="bg-brand-lightBlue rounded-lg p-3">
+              <span class="text-[8px] text-brand-slate uppercase font-bold block">Ritmo · Hospedaje</span>
+              <span id="paseRitmo" class="text-[11px] text-brand-navy font-bold block mt-0.5 leading-snug">—</span>
+            </div>
+            <div class="bg-brand-lightBlue rounded-lg p-3">
+              <span class="text-[8px] text-brand-slate uppercase font-bold block">Movilidad</span>
+              <span id="paseMovilidad" class="text-[11px] text-brand-navy font-bold block mt-0.5 leading-snug">—</span>
+            </div>
+          </div>
+
+          <div class="bg-brand-lightBlue border border-brand-blue/20 rounded-lg p-4 mb-6">
+            <span class="text-[8px] text-brand-slate uppercase font-bold block mb-2">Vista previa de tu ruta</span>
+            <ul id="paseRutaList" class="space-y-1.5 text-[11px] text-brand-navy font-semibold"></ul>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-t border-dashed border-slate-300 pt-4">
+            <div style="background: repeating-linear-gradient(90deg, #002446 0 2px, transparent 2px 5px); width: 140px; height: 36px;" aria-hidden="true"></div>
+            <a id="paseShare" href="#" target="_blank" rel="noopener noreferrer" class="bg-brand-lightBlue hover:bg-brand-blue hover:text-white text-brand-blue px-4 py-2.5 rounded-lg text-[10px] font-bold uppercase tracking-wider transition-colors text-center">
+              Compartir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="no-print flex gap-3 mt-5">
+        <button onclick="printPase()" class="flex-1 bg-brand-blue hover:bg-brand-navy text-white font-bold py-3.5 rounded-lg transition-all duration-300 tracking-wider text-xs uppercase">
+          Imprimir / Guardar PDF
+        </button>
+        <button onclick="closePase()" class="w-1/3 bg-brand-whitePure/10 hover:bg-brand-whitePure/20 border border-brand-whitePure/30 text-white font-bold py-3.5 rounded-lg transition-all duration-300 tracking-wider text-xs uppercase">
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script>
+    // ===== CONFIGURACIÓN (editar aquí) =====
+    const CONFIG = {
+      WA_NUMBER: '523334414425', // ← tu número de WhatsApp
+      FORM_SUBMIT_EMAIL: 'reservaciones@sivantur.com', // ← correo receptor (FormSubmit)
+      EMAIL_TO: 'reservaciones@sivantur.com' // ← tu correo real
+    };
+
+    // ===== DATOS DE RUTAS =====
+    const RUTAS_MX = {
+      'Bajío Pueblos Mágicos': {
+        duracion: '4 días / 3 noches',
+        ruta: ['Día 1 · CDMX → San Miguel (270 km / ~3h15m)', 'Día 2 · San Miguel a pie', 'Día 3 · San Miguel → Guanajuato (100 km)', 'Día 4 · Guanajuato → Querétaro → CDMX'],
+        paradas: 'San Miguel · Guanajuato · Querétaro'
+      },
+      'Valle de Guadalupe': {
+        duracion: '3 días / 2 noches',
+        ruta: ['Día 1 · Ensenada → Valle (90 km)', 'Día 2 · Ruta del Vino', 'Día 3 · Regreso'],
+        paradas: 'Ensenada · Ruta del Vino'
+      },
+      'Yucatán y Riviera Maya': {
+        duracion: '7 días / 6 noches',
+        ruta: ['Día 1-2 · Mérida', 'Día 3 · Valladolid + cenotes', 'Día 4-5 · Tulum', 'Día 6 · Bacalar', 'Día 7 · Regreso'],
+        paradas: 'Mérida · Valladolid · Tulum · Bacalar'
+      },
+      'Chiapas': {
+        duracion: '6 días / 5 noches',
+        ruta: ['Día 1-2 · San Cristóbal', 'Día 3 · Cañón del Sumidero', 'Día 4 · Palenque', 'Día 5 · Lagos de Montebello', 'Día 6 · Regreso'],
+        paradas: 'San Cristóbal · Palenque · Lagos de Montebello'
+      }
+    };
+
+    const INTERNACIONALES = {
+      'Japón Imperial': { duracion: '8-10 días', ruta: ['Tokio', 'Kioto', 'Nara'], paradas: 'Tokio · Kioto · Nara' },
+      'Andes y Cusco': { duracion: '7 días', ruta: ['Cusco', 'Valle Sagrado', 'Machu Picchu'], paradas: 'Cusco · Valle Sagrado · Machu Picchu' },
+      'Tanzania y Zanzíbar': { duracion: '8-9 días', ruta: ['Serengueti', 'Ngorongoro', 'Zanzíbar'], paradas: 'Serengueti · Ngorongoro · Zanzíbar' },
+      'Mediterráneo y Positano': { duracion: '6-7 días', ruta: ['Roma', 'Nápoles', 'Positano', 'Capri'], paradas: 'Roma · Positano · Capri' }
+    };
+
+    // ===== Menú móvil =====
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+    mobileMenuBtn.addEventListener('click', () => {
+      const open = mobileNav.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden', !open);
+      closeIcon.classList.toggle('hidden', open);
+      mobileMenuBtn.setAttribute('aria-expanded', String(!open));
+    });
+    mobileNav.querySelectorAll('a').forEach(l => l.addEventListener('click', () => {
+      mobileNav.classList.add('hidden');
+      menuIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    }));
+
+    // ===== Año actual =====
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // ===== Scroll reveal =====
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // ===== Wizard: modo =====
+    let modoSeleccionado = '';
+    document.querySelectorAll('.mode-card').forEach(card => {
+      card.addEventListener('click', () => {
+        document.querySelectorAll('.mode-card').forEach(c => c.classList.remove('selected'));
+        card.classList.add('selected');
+        modoSeleccionado = card.dataset.modo;
+      });
+    });
+    function selectModo(m) {
+      document.querySelectorAll('.mode-card').forEach(c => c.classList.toggle('selected', c.dataset.modo === m));
+      modoSeleccionado = m;
+    }
+
+    // ===== Chips de intereses =====
+    const interests = [];
+    document.querySelectorAll('#interests .chip-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const val = btn.dataset.chip;
+        const idx = interests.indexOf(val);
+        if (idx > -1) { interests.splice(idx, 1); btn.classList.remove('bg-brand-blue', 'text-white', 'border-brand-blue'); btn.setAttribute('aria-pressed', 'false'); }
+        else { interests.push(val); btn.classList.add('bg-brand-blue', 'text-white', 'border-brand-blue'); btn.setAttribute('aria-pressed', 'true'); }
+      });
+    });
+
+    // ===== Wizard pasos =====
+    const steps = document.querySelectorAll('.wizard-step');
+    let currentStep = 1;
+    function updateProgress() {
+      document.getElementById('progress-bar').style.width = (currentStep / steps.length) * 100 + '%';
+      document.getElementById('step-counter').textContent = currentStep + ' / ' + steps.length;
+    }
+    function showStep(n) {
+      currentStep = Math.min(Math.max(n, 1), steps.length);
+      steps.forEach(s => s.classList.toggle('active', Number(s.dataset.step) === currentStep));
+      updateProgress();
+      document.getElementById('wizardCard').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+    function wizardNext(n) { showStep(n); }
+    function wizardBack(n) { showStep(n); }
+
+    // ===== Precarga desde tarjetas =====
+    function selectDestino(destName) {
+      document.getElementById('w-destino').value = destName;
+      showStep(1);
+      document.getElementById('wizardCard').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    function selectPaquete(paquete, destino) {
+      selectModo('Paquete seleccionado');
+      selectDestino(destino);
+    }
+    function validarDestino() {
+      const input = document.getElementById('w-destino');
+      if (!input.value.trim()) {
+        input.classList.add('border-red-400');
+        input.focus();
+        openSuccessModal('Escribe el destino que te gustaría conocer para continuar.');
+        return;
+      }
+      input.classList.remove('border-red-400');
+      wizardNext(3);
+    }
+
+    // ===== Formatear fechas =====
+    function fmtDate(v) {
+      if (!v) return 'Flexibles';
+      const d = new Date(v + 'T00:00:00');
+      return d.toLocaleDateString('es-MX', { day: '2-digit', month: 'short' });
+    }
+
+    // ===== Enviar email vía FormSubmit =====
+    async function sendEmailLead(payload) {
+      if (!CONFIG.FORM_SUBMIT_EMAIL) { console.warn('FormSubmit no configurado. Solo se envió WhatsApp.'); return; }
+      const body = {
+        subject: 'Nuevo lead Sivantur — Viaje a diseñar',
+        name: payload.nombre,
+        email: payload.email,
+        phone: payload.whatsapp || '—',
+        message: payload.mensaje,
+        _template: 'table',
+        _captcha: 'false'
+      };
+      try { await fetch('https://formsubmit.co/ajax/' + CONFIG.FORM_SUBMIT_EMAIL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(body) }); }
+      catch (e) { console.warn('Error enviando email:', e); }
+    }
+
+    // ===== Wizard submit =====
+    document.getElementById('viajeWizard').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = {
+        nombre: document.getElementById('w-nombre').value.trim(),
+        email: document.getElementById('w-email').value.trim(),
+        whatsapp: document.getElementById('w-whatsapp').value.trim(),
+        destino: document.getElementById('w-destino').value,
+        flexible: document.getElementById('w-flexible').checked,
+        desde: document.getElementById('w-desde').value,
+        hasta: document.getElementById('w-hasta').value,
+        adultos: document.getElementById('w-adultos').value,
+        ninos: document.getElementById('w-ninos').value,
+        ritmo: document.getElementById('w-ritmo').value,
+        hospedaje: document.getElementById('w-hospedaje').value,
+        budget: document.getElementById('w-budget').value,
+        llega: document.getElementById('w-llega').value,
+        moverse: document.getElementById('w-moverse').value
+      };
+
+      if (!data.nombre || !data.email || !data.whatsapp) {
+        openSuccessModal('Completa tu nombre, correo y WhatsApp para que podamos contactarte.');
+        return;
+      }
+      if (!document.getElementById('w-privacidad').checked) {
+        openSuccessModal('Para continuar, acepta el Aviso de Privacidad (casilla obligatoria).');
+        return;
+      }
+
+      const tipo = modoSeleccionado || 'A medida';
+      const fechas = data.flexible || (!data.desde && !data.hasta)
+        ? 'Fechas flexibles'
+        : `${fmtDate(data.desde)} → ${fmtDate(data.hasta)}`;
+      const pax = `${data.adultos} adulto(s)${data.ninos !== '0' ? ' + ' + data.ninos + ' niño(s)' : ''}`;
+      const interes = interests.length ? interests.join(', ') : 'Por definir';
+
+      const msg = `Hola Sivantur! Soy ${data.nombre}. Busco un viaje (${tipo}) a ${data.destino}. Fechas: ${fechas}. Viajeros: ${pax}. Ritmo: ${data.ritmo}. Hospedaje: ${data.hospedaje}. Presupuesto: ${data.budget} pp. Llego en ${data.llega.toLowerCase()} y en destino me muevo ${data.moverse.toLowerCase()}. Intereses: ${interes}. Mi WhatsApp: ${data.whatsapp}.`;
+      const encoded = encodeURIComponent(msg);
+
+      window.open(`https://wa.me/${CONFIG.WA_NUMBER}?text=${encoded}`, '_blank');
+      await sendEmailLead({ nombre: data.nombre, email: data.email, whatsapp: data.whatsapp, mensaje: msg });
+
+      window.__viaje = { ...data, tipo, fechas, pax, interes };
+
+      document.getElementById('viajeWizard').reset();
+      document.querySelectorAll('.mode-card').forEach(c => c.classList.remove('selected'));
+      document.querySelectorAll('#interests .chip-pill').forEach(b => { b.classList.remove('bg-brand-blue', 'text-white', 'border-brand-blue'); b.setAttribute('aria-pressed', 'false'); });
+      interests.length = 0;
+      modoSeleccionado = '';
+      showStep(1);
+
+      openPase();
+    });
+
+    // ===== Contacto simple =====
+    document.getElementById('contactForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const nombre = document.getElementById('c-nombre').value.trim();
+      const email = document.getElementById('c-email').value.trim();
+      const msg = document.getElementById('c-msg').value.trim();
+
+      if (!nombre || !email) { openSuccessModal('Completa al menos tu nombre y correo.'); return; }
+
+      const fullMsg = `Consulta desde el sitio (${nombre}, ${email}): ${msg || 'Sin detalles adicionales.'}`;
+      await sendEmailLead({ nombre, email, whatsapp: '', mensaje: fullMsg });
+      document.getElementById('contactForm').reset();
+      openSuccessModal('Gracias ' + nombre + ', tu consulta fue enviada. Te respondemos en menos de 24 horas hábiles.');
+    });
+
+    function sendWhatsAppContact() {
+      const nombre = document.getElementById('c-nombre').value.trim() || 'amigo de Sivantur';
+      const msg = document.getElementById('c-msg').value.trim();
+      const text = encodeURIComponent(`Hola Sivantur! Soy ${nombre}. ${msg}`);
+      window.open(`https://wa.me/${CONFIG.WA_NUMBER}?text=${text}`, '_blank');
+    }
+
+    // ===== Modal de confirmación =====
+    const successModal = document.getElementById('successModal');
+    const successModalMessage = document.getElementById('successModalMessage');
+    function openSuccessModal(message) {
+      successModalMessage.textContent = message;
+      successModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeSuccessModal() {
+      successModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    successModal.addEventListener('click', (e) => { if (e.target === successModal) closeSuccessModal(); });
+
+    // ===== Modal Pase de Ruta =====
+    const paseModal = document.getElementById('paseModal');
+    function openPase() {
+      const d = window.__viaje || {};
+      const info = RUTAS_MX[d.destino] || INTERNACIONALES[d.destino] || {};
+
+      document.getElementById('paseNombre').textContent = d.nombre || 'Viajero Sivantur';
+      document.getElementById('paseTipo').textContent = d.tipo || 'A medida';
+      document.getElementById('paseDestino').textContent = d.destino || 'Por definir';
+      document.getElementById('paseDuracion').textContent = info.duracion || 'Por definir';
+      document.getElementById('pasePax').textContent = d.pax || '—';
+      document.getElementById('paseFechas').textContent = d.fechas || '—';
+      document.getElementById('paseRitmo').textContent = `${d.ritmo || 'Equilibrado'} · ${d.hospedaje || 'Hotel con encanto'}`;
+      document.getElementById('paseMovilidad').textContent = `${d.llega || 'Vuelo propio'} / ${d.moverse || 'Combinado'}`;
+      document.getElementById('paseCode').textContent = 'SV-' + String(Math.floor(1000 + Math.random() * 9000));
+
+      const list = document.getElementById('paseRutaList');
+      list.innerHTML = '';
+      const items = info.ruta || ['Ruta por definir con tu asesor.'];
+      items.forEach(item => {
+        const li = document.createElement('li');
+        li.className = 'flex items-start gap-2';
+        li.innerHTML = '<span class="text-brand-blue mt-0.5">▸</span> ' + item;
+        list.appendChild(li);
+      });
+
+      const shareMsg = encodeURIComponent(`Mi Pase de Ruta Sivantur · ${d.destino || 'viaje a medida'} (${info.duracion || ''}). Diseña tu viaje en sivantur.com ✨`);
+      document.getElementById('paseShare').href = `https://wa.me/?text=${shareMsg}`;
+
+      paseModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closePase() {
+      paseModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    paseModal.addEventListener('click', (e) => { if (e.target === paseModal) closePase(); });
+    function printPase() { window.print(); }
+
+    // ===== Asistente (preguntas frecuentes) =====
+    const chatPanel = document.getElementById('chatPanel');
+    const chatToggle = document.getElementById('chatToggle');
+    const chatMessages = document.getElementById('chatMessages');
+
+    const FAQ = {
+      amedida: 'Un viaje a medida incluye la ruta día por día, paradas, kilómetros y tiempos de manejo, hoteles, traslados y actividades. Tú nos dices qué quieres vivir y nosotros diseñamos cada detalle.',
+      vuelos: 'No vendemos vuelos sueltos. Nos encargamos de todo lo que pasa en tierra: rutas, hoteles, paradas, traslados y actividades. Tu vuelo lo gestionas con la aerolínea o agencia de tu preferencia.',
+      costo: 'El costo del diseño depende de la complejidad del viaje. Lo cotizamos en pesos mexicanos (MXN) antes de empezar y siempre se muestra como "desde", sujeto a disponibilidad.',
+      pago: 'Trabajamos con métodos de pago seguros en México: transferencia, depósito o tarjeta. Te detallamos las opciones en tu propuesta formal antes de confirmar reservas.',
+      falla: 'Durante tu viaje tienes un asistente disponible 24/7 que reacomoda traslados, ajusta paradas o resuelve imprevistos al instante para que no pierdas tiempo ni tranquilidad.'
+    };
+
+    chatToggle.addEventListener('click', () => {
+      const open = chatPanel.classList.toggle('hidden');
+      chatIcon.classList.toggle('hidden', !open);
+      chatCloseIcon.classList.toggle('hidden', open);
+      chatToggle.setAttribute('aria-expanded', String(!open));
+    });
+
+    function appendMessage(text, isBot = true) {
+      const div = document.createElement('div');
+      div.className = isBot
+        ? 'chat-bubble-in bg-brand-lightBlue border border-slate-200 text-brand-navy text-xs rounded-2xl rounded-tl-sm p-3.5 max-w-[85%]'
+        : 'chat-bubble-in bg-brand-blue text-white text-xs rounded-2xl rounded-tr-sm p-3.5 max-w-[85%] ml-auto';
+      div.textContent = text;
+      chatMessages.appendChild(div);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    document.querySelectorAll('[data-faq]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.faq;
+        appendMessage(btn.textContent, false);
+        setTimeout(() => appendMessage(FAQ[key] || 'Déjame conectarte con un asesor humano por WhatsApp.'), 400);
+      });
+    });
+  </script>
+</body>
+</html>
