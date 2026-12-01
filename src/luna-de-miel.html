@@ -74,8 +74,8 @@
     box-shadow:0 2px 14px rgba(0,43,92,.08);
   }
   .header-inner{display:flex;align-items:center;justify-content:space-between;height:74px}
-  .brand{font-family:var(--serif);font-weight:800;font-size:1.45rem;letter-spacing:.02em;color:var(--navy)}
-  .brand span{color:var(--orange)}
+  .brand{display:inline-flex;align-items:center;color:var(--navy)}
+  .brand img{height:50px;width:auto;display:block}
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
     font-family:var(--serif);font-weight:600;font-size:.98rem;
@@ -168,8 +168,8 @@
 
   .site-footer{background:var(--navy);color:#fff;padding:52px 0 24px}
   .footer-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:28px;align-items:flex-start}
-  .footer-brand .brand{color:#fff}
-  .footer-brand p{margin-top:10px;max-width:340px;color:rgba(255,255,255,.72);font-size:.9rem;font-weight:300}
+  .footer-logo{height:46px;width:auto;display:block}
+  .footer-brand p{margin-top:12px;max-width:340px;color:rgba(255,255,255,.72);font-size:.9rem;font-weight:300}
   .footer-col h4{font-family:var(--serif);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin-bottom:12px;font-weight:600}
   .footer-col a{display:block;padding:5px 0;color:rgba(255,255,255,.85);font-size:.9rem;transition:color .2s ease}
   .footer-col a:hover{color:var(--yellow)}
@@ -197,7 +197,7 @@
   }
   @media (max-width:600px){
     .header-inner{height:64px}
-    .brand{font-size:1.2rem}
+    .brand img{height:38px}
     .header-cta{padding:.6rem 1rem;font-size:.82rem}
     .hero{padding:70px 0 150px;min-height:auto}
     .search-zone{margin-top:-72px}
@@ -217,7 +217,7 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="#top" aria-label="Sivantur, inicio">SIVANTUR<span>.</span></a>
+    <a class="brand" href="#top" aria-label="Sivantur, inicio"><img src="assets/logo.png" alt="Sivantur — Tu aliado experto en viajes" width="401" height="171" decoding="async"></a>
     <a class="btn btn-orange header-cta" href="#cotizar">Cotizar ahora</a>
   </div>
 </header>
@@ -350,7 +350,7 @@
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <span class="brand">SIVANTUR<span>.</span></span>
+        <img class="footer-logo" src="assets/logo-blanco.png" alt="Sivantur — Tu aliado experto en viajes" width="401" height="171" decoding="async">
         <p>Concierge de lunas de miel puerta a puerta en los destinos más exclusivos del mundo.</p>
       </div>
       <div class="footer-col">
