@@ -35,6 +35,12 @@ if (fs.existsSync(ASSETS_SRC)) {
   console.log('✓ Assets copiados → dist/assets/');
 }
 
+const LANDING_SRC = path.join(ROOT, 'src', 'luna-de-miel.html');
+if (fs.existsSync(LANDING_SRC)) {
+  fs.copyFileSync(LANDING_SRC, path.join(DIST_DIR, 'luna-de-miel.html'));
+  console.log('✓ Landing luna de miel → dist/luna-de-miel.html');
+}
+
 fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), [
   'User-agent: *',
   'Allow: /',
@@ -48,6 +54,11 @@ fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), `<?xml version="1.0" encodi
     <loc>https://www.sivantur.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.sivantur.com/luna-de-miel.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.sivantur.com/aviso-privacidad.html</loc>
